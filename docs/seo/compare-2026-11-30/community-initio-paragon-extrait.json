@@ -1,0 +1,48 @@
+{
+  "slug": "initio-paragon-extrait",
+  "name": "Initio Paragon Extrait",
+  "checked": "2026-11-30",
+  "comment_count": 38,
+  "coverage": {
+    "reddit": 38
+  },
+  "sources": [
+    {
+      "site": "Reddit r/fragrance",
+      "url": "https://www.reddit.com/r/fragrance/comments/1g6st8a/is_initio_paragon_good/",
+      "title": "Is Initio Paragon good?",
+      "comments_read": 20
+    },
+    {
+      "site": "Reddit r/Colognes",
+      "url": "https://www.reddit.com/r/Colognes/comments/1sj000w/thoughts_on_initio_paragon_and_side_effect/",
+      "title": "Thoughts on initio paragon and side effect?",
+      "comments_read": 18
+    }
+  ],
+  "credits_used": 4,
+  "reddit": {
+    "question": "Is Initio Paragon a safe blind buy?",
+    "answer": "No, says Reddit, mostly: sample first. Fans call it unique and some name it a favorite, but the heavy plum and woody edge split people, and one commenter regretted a blind buy immediately.",
+    "sample_first": 4,
+    "blind_buy_ok": 2,
+    "took_a_side": 6,
+    "tally_note": "Small tally: of 38 comments in two threads, 6 ruled on blind buying. The 2 who backed it were replying to someone who had already bought a bottle with an easy return policy.",
+    "praise": [
+      "Unique, juicy plum that people remember",
+      "Some call it a favorite or top five",
+      "Best in cool weather, unisex leaning masculine"
+    ],
+    "advice": "Commenters' route: a sample of Paragon and anything you are weighing it against before a full bottle.",
+    "threads": [
+      0,
+      1
+    ]
+  },
+  "complaints": [
+    "Plum can be too heavy",
+    "Woody aromachemicals turn abrasive if oversprayed",
+    "Too herbal for some",
+    "Initio's style reads dense and musky to some"
+  ]
+}

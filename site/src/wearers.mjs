@@ -4,7 +4,7 @@
 import fs from 'fs';
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DIR = (process.env.CONTENT||'/mnt/project-files/content/')+'community/';
-export function loadWearers(slug){ try{ const d=JSON.parse(fs.readFileSync(DIR+slug+'.json','utf8')); return d&&d.headline&&d.comment_count>0?d:null; }catch{ return null; } }
+export function loadWearers(slug){ try{ const d=JSON.parse(fs.readFileSync(DIR+slug+'.json','utf8')); return d&&((d.headline&&d.comment_count>0)||(d.reddit&&d.reddit.answer))?d:null; }catch{ return null; } }
 export const wearersCss = `/* what wearers say */
 .ws-lede{font:500 1.45em/1.25 var(--serif);margin:.1em 0 .8em;max-width:34em}
 .ws-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}.ws-grid div{background:var(--card);border:1px solid var(--line);padding:14px 16px}.ws-grid dt{font:11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}.ws-grid dd{margin:0;font-size:.95em;line-height:1.5}
@@ -16,7 +16,7 @@ export const wearersCss = `/* what wearers say */
 const SITES = d => { const c=d.coverage||{}; const n=[['reddit','Reddit'],['basenotes','Basenotes'],['fragrantica','Fragrantica'],['tiktok','TikTok'],['other','other forums']].filter(([k])=>c[k]>0).map(([,v])=>v);
   return n.length>1 ? n.slice(0,-1).join(', ')+' and '+n.at(-1) : (n[0]||'fragrance forums'); };
 const LV = {low:['Low',1,'Mostly agreed'],medium:['Medium',2,'Split'],high:['High',3,'Love it or hate it']};
-export function wearersSection(d){ if(!d) return '';
+export function wearersSection(d){ if(!d||!d.headline) return '';
   const cell=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
   const lv=LV[(d.divisiveness&&d.divisiveness.level)||'']||null;
   const comp=(d.complaints||[]).filter(Boolean);
