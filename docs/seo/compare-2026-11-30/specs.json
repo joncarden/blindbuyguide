@@ -1,0 +1,253 @@
+{
+ "_note": "Comparison 'at a glance' layer (2026-11-30). verdict_line = one-line verdict shown under the H1. year/character override library fields per scent (character is our notes-based read, never a wear claim). Performance comes from content/community/<slug>.json (what wearers report) unless 'performance' overrides it. picks = real catalog scents with live sample prices; labels are 'The step-up' (richer/denser sibling) and 'The other route' (lighter or different take). Never dupes or clones.",
+ "years": {
+  "tom-ford-oud-wood": 2007,
+  "creed-aventus": 2010,
+  "creed-green-irish-tweed-edp": 1985,
+  "hacivat-extrait": 2017,
+  "gypsy-water-edp": 2008,
+  "herod-edp": 2012,
+  "pegasus-edp": 2011,
+  "replica-beach-walk-edt": 2012,
+  "maison-margiela-replica-lazy-sunday-morning-edt": 2013,
+  "replica-by-the-fireplace-edt": 2015,
+  "tom-ford-lost-cherry-edp": 2018,
+  "tom-ford-cherry-smoke-edp": 2022,
+  "tom-ford-noir-de-noir-edp": 2007,
+  "baccarat-rouge-540-edp": 2015
+ },
+ "character": {
+  "tom-ford-oud-wood": "Smooth, polished oud: spice and woods on a tonka-vanilla base",
+  "oud-for-greatness": "Loud saffron oud with lavender and patchouli; a statement scent",
+  "baccarat-rouge-540-edp": "Airy saffron-jasmine over cedar and ambergris; the famous candy-floss glow",
+  "mfk-baccarat-rouge-540-extrait": "Denser, richer take on 540 with bitter almond and musk",
+  "oud-satin-mood-edp": "Plush rose-violet oud on amber and vanilla",
+  "black-orchid-edp": "Dark floral: black truffle, ylang-ylang and dark chocolate over patchouli and incense",
+  "tom-ford-noir-de-noir-edp": "Dark rose and truffle with oud and patchouli",
+  "creed-aventus": "Smoky pineapple-birch fruity chypre; the crowd favorite",
+  "creed-absolu-aventus-extrait": "Juicier, spicier Aventus with ginger, cinnamon and vetiver",
+  "creed-green-irish-tweed-edp": "Green lemon-peppermint fougere with lavender and oakmoss; clean and classic",
+  "hacivat-extrait": "Bright pineapple-grapefruit over oakmoss and patchouli; drier and mossier than Aventus",
+  "delina-edp": "Rose-lychee floral with rhubarb and vanilla; pink and sweet",
+  "parfums-de-marly-delina-exclusif-edp": "Deeper, ambery Delina with incense and oud notes",
+  "gypsy-water-edp": "Pine, juniper and lemon over incense and vanilla; soft and woody",
+  "mojave-ghost-edp": "Ambrette, magnolia and sandalwood; a quiet musky floral",
+  "layton": "Apple, lavender and vanilla over woods; sweet and crowd-pleasing",
+  "herod-edp": "Tobacco and cinnamon on vanilla and woods; warm and resinous",
+  "pegasus-edp": "Almond, anise and vanilla over sandalwood; creamy and soft",
+  "replica-beach-walk-edt": "Bergamot, coconut milk and musk; sunscreen-and-sea bright",
+  "maison-margiela-replica-lazy-sunday-morning-edt": "Clean white musk, iris and lily of the valley; fresh laundry",
+  "replica-by-the-fireplace-edt": "Smoky chestnut, clove and vanilla; campfire-sweet",
+  "replica-jazz-club-edt": "Rum, tobacco and vanilla with pink pepper; boozy and warm",
+  "santal-33-edp": "Sandalwood, cardamom and leather; dry, woody, famous",
+  "another-13-edp": "Musky ambrette and Iso E Super with a faint pear; a skin-like aura",
+  "tom-ford-lost-cherry-edp": "Black cherry and almond liqueur over tonka; sweet and syrupy",
+  "tom-ford-cherry-smoke-edp": "Cherry with smoke, saffron and leather; darker and drier",
+  "tom-ford-tobacco-vanille-edp": "Tobacco leaf, vanilla and dried fruit; rich and sweet",
+  "angels-share-edp": "Cognac, cinnamon and praline; boozy dessert",
+  "tom-ford-tuscan-leather-edp": "Raspberry, saffron and leather over suede; bold and raw",
+  "ombre-leather-edp": "Cardamom, jasmine and soft leather; smoother and wearable"
+ },
+ "pairs": {
+  "tom-ford-oud-wood-vs-oud-for-greatness": {
+   "verdict_line": "Everyday oud vs statement oud.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "tom-ford-oud-wood-parfum",
+     "why": "Oud Wood in its 2024 Parfum strength: the same tonka-vanilla base with pink pepper, rosemary and patchouli added."
+    },
+    {
+     "label": "The other route",
+     "slug": "initio-oud-for-greatness-neo-edp",
+     "why": "The 2024 Neo flanker lists bergamot, lavender and fir balsam with the oud and saffron, a brighter read on paper."
+    }
+   ]
+  },
+  "baccarat-rouge-540-edp-vs-mfk-baccarat-rouge-540-extrait": {
+   "verdict_line": "The airy original vs the richer, almond-musk extrait.",
+   "picks": [
+    {
+     "label": "The other route",
+     "slug": "oud-satin-mood-edp",
+     "why": "Same house, rose-violet oud on amber and vanilla, for when you want 540's polish with more weight."
+    }
+   ]
+  },
+  "baccarat-rouge-540-edp-vs-oud-satin-mood-edp": {
+   "verdict_line": "Airy saffron glow vs plush rose-oud velvet.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "mfk-oud-satin-mood-extrait",
+     "why": "The extrait version leans harder on rose, violet and vanilla over the oud."
+    }
+   ]
+  },
+  "black-orchid-edp-vs-tom-ford-noir-de-noir-edp": {
+   "verdict_line": "Boozy-floral drama vs dark rose and truffle."
+  },
+  "creed-aventus-vs-creed-absolu-aventus-extrait": {
+   "verdict_line": "The icon vs its juicier, spicier extrait."
+  },
+  "creed-aventus-vs-creed-green-irish-tweed-edp": {
+   "verdict_line": "Smoky-fruity crowd favorite vs clean green classic.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "creed-absolu-aventus-extrait",
+     "why": "The 2023 extrait adds ginger, cardamom and cinnamon to the Aventus fruit."
+    }
+   ]
+  },
+  "creed-aventus-vs-hacivat-extrait": {
+   "verdict_line": "Smoky pineapple vs dry, green pineapple.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "creed-absolu-aventus-extrait",
+     "why": "If Aventus wins, the 2023 extrait is the spicier, juicier version."
+    }
+   ]
+  },
+  "delina-edp-vs-parfums-de-marly-delina-exclusif-edp": {
+   "verdict_line": "Pink rose-lychee vs deeper, ambery rose.",
+   "picks": [
+    {
+     "label": "The other route",
+     "slug": "parfums-de-marly-delina-la-rosee-edp",
+     "why": "The 2021 La Rosee lists pear, peony and watery notes over white musk: the lighter Delina."
+    }
+   ]
+  },
+  "gypsy-water-edp-vs-mojave-ghost-edp": {
+   "verdict_line": "Soft pine-and-incense woods vs quiet musky floral.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "byredo-gypsy-water-absolu-extrait",
+     "why": "The extrait version lists black pepper, incense, orris and vanilla absolute."
+    },
+    {
+     "label": "The step-up",
+     "slug": "byredo-mojave-ghost-absolu-extrait",
+     "why": "The 2024 Absolu is Mojave Ghost at extrait strength."
+    }
+   ]
+  },
+  "layton-vs-herod-edp": {
+   "verdict_line": "Sweet apple-lavender vs warm tobacco-cinnamon.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "parfums-de-marly-layton-exclusif-extrait",
+     "why": "Layton Exclusif lists coffee, civet and pink pepper with the bergamot, rose and vanilla."
+    }
+   ]
+  },
+  "layton-vs-pegasus-edp": {
+   "verdict_line": "Sweet apple-lavender vs creamy almond-vanilla.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "parfums-de-marly-pegasus-exclusif-extrait",
+     "why": "Pegasus Exclusif lists heliotrope, bitter almond and lavender over oud and amber."
+    },
+    {
+     "label": "The step-up",
+     "slug": "parfums-de-marly-layton-exclusif-extrait",
+     "why": "Layton Exclusif lists coffee, civet and pink pepper with the bergamot, rose and vanilla."
+    }
+   ]
+  },
+  "replica-beach-walk-edt-vs-maison-margiela-replica-lazy-sunday-morning-edt": {
+   "verdict_line": "Sunscreen-and-sea vs clean white laundry."
+  },
+  "replica-by-the-fireplace-edt-vs-replica-jazz-club-edt": {
+   "verdict_line": "Campfire-sweet vs boozy tobacco lounge."
+  },
+  "santal-33-edp-vs-another-13-edp": {
+   "verdict_line": "Dry sandalwood signature vs a skin-like musk aura."
+  },
+  "tom-ford-lost-cherry-edp-vs-tom-ford-cherry-smoke-edp": {
+   "verdict_line": "Syrupy cherry liqueur vs darker, smoky cherry."
+  },
+  "tom-ford-oud-wood-vs-tom-ford-tobacco-vanille-edp": {
+   "verdict_line": "Polished woods vs rich tobacco dessert.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "tom-ford-oud-wood-parfum",
+     "why": "Oud Wood in its 2024 Parfum strength, with pink pepper, rosemary and patchouli."
+    },
+    {
+     "label": "The step-up",
+     "slug": "tom-ford-tobacco-vanille-parfum",
+     "why": "The Parfum lists tobacco leaf, bitter orange, ginger, whiskey and oak."
+    }
+   ]
+  },
+  "tom-ford-tobacco-vanille-edp-vs-angels-share-edp": {
+   "verdict_line": "Tobacco and dried fruit vs cognac and praline.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "tom-ford-tobacco-vanille-parfum",
+     "why": "The Parfum lists tobacco leaf, bitter orange, ginger, whiskey and oak."
+    },
+    {
+     "label": "The other route",
+     "slug": "kilian-angels-share-paradis-extrait",
+     "why": "The extrait flanker adds raspberry and rose to the cognac and praline."
+    }
+   ]
+  },
+  "tom-ford-tobacco-vanille-edp-vs-replica-by-the-fireplace-edt": {
+   "verdict_line": "Rich tobacco dessert vs smoky campfire-sweet.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "tom-ford-tobacco-vanille-parfum",
+     "why": "The Parfum lists tobacco leaf, bitter orange, ginger, whiskey and oak."
+    }
+   ]
+  },
+  "tom-ford-tuscan-leather-edp-vs-ombre-leather-edp": {
+   "verdict_line": "Raw, bold leather vs smooth, wearable leather.",
+   "picks": [
+    {
+     "label": "The step-up",
+     "slug": "tom-ford-tuscan-leather-intense-edp",
+     "why": "The 2019 Intense adds davana, olibanum and suede to the raspberry leather."
+    },
+    {
+     "label": "The other route",
+     "slug": "tom-ford-eau-dombre-leather-edt",
+     "why": "The 2024 Eau d'Ombre Leather lists cardamom, ginger and coriander: the lighter leather."
+    }
+   ]
+  }
+ },
+ "performance": {
+  "angels-share-edp": "Most report 8 to 12 hours; heavy early, so go light",
+  "another-13-edp": "Wildly split, 2 hours to all day; stays close",
+  "baccarat-rouge-540-edp": "Most report 8 to 12 hours; strong, diffusive cloud",
+  "black-orchid-edp": "Most report 8 to 12+ hours; strong early",
+  "creed-aventus": "Most report 6 to 10 hours; strong first hour or two, then softer",
+  "creed-green-irish-tweed-edp": "Split, 3 to 9 hours; close to skin after 1 to 3",
+  "delina-edp": "Called long-lasting; often room-noticeable",
+  "gypsy-water-edp": "Thin data: often fades within a few hours; soft and close",
+  "hacivat-extrait": "Most report 8 to 12 hours; often called a beast",
+  "herod-edp": "Most report 8 to 11 hours; moderate after a strong opening",
+  "layton": "Most report 8 to 12 hours; loud early, then closer",
+  "mojave-ghost-edp": "Thin data: 4 to 5 hours for some; settles close",
+  "ombre-leather-edp": "Most report 8 to 12 hours; projection reports mixed",
+  "oud-for-greatness": "Most report 10+ hours; strong to enormous projection",
+  "replica-by-the-fireplace-edt": "Split: some say it fades in a few hours, others say a little goes a long way",
+  "replica-jazz-club-edt": "Split, 2 to 10 hours; mostly moderate and close",
+  "santal-33-edp": "6 hours to all day, clings to clothes; close after the first hour",
+  "tom-ford-lost-cherry-edp": "Split: 1 to 2 hours for many, all day for some; mostly close",
+  "tom-ford-oud-wood": "Split, 4 to 9 hours; soft to moderate, office-polite",
+  "tom-ford-tobacco-vanille-edp": "Most report 8 to 12+ hours; strong early, then a sweet skin scent"
+ }
+}

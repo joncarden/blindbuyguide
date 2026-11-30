@@ -8,5 +8,18 @@
       "cursor/**": false,
       "fix/**": false
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "blindbuyguide.vercel.app"
+        }
+      ],
+      "destination": "https://www.blindbuyguide.com/:path*",
+      "permanent": true
+    }
+  ]
 }
