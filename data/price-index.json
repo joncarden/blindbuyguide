@@ -1,7 +1,7 @@
 {
  "title": "Blind Buy Guide price index",
  "source": "https://www.blindbuyguide.com/price-book/",
- "date_checked": "2026-11-23",
+ "date_checked": "2026-11-30",
  "currency": "USD",
  "note": "Prices are as shown on retailer pages on date_checked and change often. best_in_stock_bottle is the lowest price per ml among full bottles marked in stock.",
  "items": [
@@ -87,7 +87,7 @@
    "best_bottle_price_usd": 290,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-1861-renaissance-edp",
@@ -101,7 +101,7 @@
    "best_bottle_price_usd": 285,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-1996-inez-and-vinoodh-edp",
@@ -185,7 +185,7 @@
    "best_bottle_price_usd": 215,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-400-extrait",
@@ -241,7 +241,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-a-balm-of-calm-edp",
@@ -297,7 +297,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "roja-a-midsummer-dream-edp",
@@ -353,7 +353,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-absolue-pour-le-soir-edp",
@@ -381,7 +381,7 @@
    "best_bottle_price_usd": 410,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-accento-overdose-edp",
@@ -619,7 +619,7 @@
    "best_bottle_price_usd": 660,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-alexandria-iii-edp",
@@ -717,7 +717,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-althair-exclusif-extrait",
@@ -955,7 +955,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "ambrette-9-edp",
@@ -969,7 +969,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "boadicea-the-victorious-amethyst-edp",
@@ -1011,7 +1011,7 @@
    "best_bottle_price_usd": 395,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amyris-femme",
@@ -1025,7 +1025,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amyris-homme-edt",
@@ -1039,7 +1039,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mugler-angel-edp",
@@ -1109,7 +1109,7 @@
    "best_bottle_price_usd": 415,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "kilian-angels-share-paradis-extrait",
@@ -1137,7 +1137,7 @@
    "best_bottle_price_usd": 340,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "ani-x-by-nishane",
@@ -1179,7 +1179,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-aoud-cafe-edp",
@@ -1305,7 +1305,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "kilian-apple-brandy-edp",
@@ -1403,7 +1403,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-aqua-vitae-edt",
@@ -1697,7 +1697,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "louis-vuitton-attrape-reves-edp",
@@ -1767,7 +1767,7 @@
    "best_bottle_price_usd": 380,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "comme-des-garcons-avignon-edt",
@@ -1865,7 +1865,7 @@
    "best_bottle_price_usd": 360,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Bergdorf Goodman",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-baccarat-rouge-540-extrait",
@@ -1977,7 +1977,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-bal-d-afrique-absolu-extrait",
@@ -1991,7 +1991,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "gucci-bamboo-edp",
@@ -2159,7 +2159,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "roja-bergdorf-goodman-pour-homme-edp",
@@ -2229,7 +2229,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-bigarade-concentree-edp",
@@ -2243,7 +2243,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "ormonde-jayne-bijou-zafran-edp",
@@ -2271,7 +2271,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nasomatto-black-afgano-extrait",
@@ -2439,7 +2439,7 @@
    "best_bottle_price_usd": 375,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-black-saffron-edp",
@@ -2453,7 +2453,7 @@
    "best_bottle_price_usd": 235,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-black-saffron-absolu-extrait",
@@ -2523,7 +2523,7 @@
    "best_bottle_price_usd": 182.75,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Liberty",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "bond-no-9-bleecker-street-edp",
@@ -2691,7 +2691,7 @@
    "best_bottle_price_usd": 345,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "ex-nihilo-blue-talisman-extrait",
@@ -2705,7 +2705,7 @@
    "best_bottle_price_usd": 455,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "MicroPerfumes",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "goldfield-and-banks-bohemian-lime-extrait",
@@ -2789,7 +2789,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-bois-obscur-extrait",
@@ -3083,7 +3083,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-cafe-rose-edp",
@@ -3139,7 +3139,7 @@
    "best_bottle_price_usd": 420,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "initio-cant-get-enough-edp",
@@ -3209,21 +3209,21 @@
    "best_bottle_price_usd": 460,
    "best_bottle_ml": 125,
    "best_bottle_retailer": "Neiman Marcus",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "carnal-flower-edp",
    "name": "Carnal Flower Eau de Parfum",
    "house": "Frederic Malle",
    "url": "https://www.blindbuyguide.com/scents/carnal-flower-edp/",
-   "lowest_sample_usd": 7.99,
-   "lowest_sample_ml": 1,
-   "lowest_sample_retailer": "Fragrances Line",
+   "lowest_sample_usd": 6.74,
+   "lowest_sample_ml": 0.75,
+   "lowest_sample_retailer": "MicroPerfumes",
    "best_in_stock_bottle_usd_per_ml": null,
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-casablanca-lily-extrait",
@@ -3237,7 +3237,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-casafutura-edp",
@@ -3265,7 +3265,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "donna-karan-cashmere-mist-edp",
@@ -3328,14 +3328,14 @@
    "name": "Cedrat Boise",
    "house": "Mancera",
    "url": "https://www.blindbuyguide.com/scents/cedrat-boise/",
-   "lowest_sample_usd": 2.78,
+   "lowest_sample_usd": 3.97,
    "lowest_sample_ml": 0.75,
    "lowest_sample_retailer": "MicroPerfumes",
    "best_in_stock_bottle_usd_per_ml": null,
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-centaurus-edp",
@@ -3671,7 +3671,7 @@
    "best_bottle_price_usd": 395,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Serge Lutens",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-clandestine-clara-edp",
@@ -3811,7 +3811,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "acqua-di-parma-colonia-intensa-edc",
@@ -3993,7 +3993,7 @@
    "best_bottle_price_usd": 495,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-aventus-for-her-edp",
@@ -4007,7 +4007,7 @@
    "best_bottle_price_usd": 304,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Liberty London (US site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-bois-du-portugal-edp",
@@ -4021,7 +4021,7 @@
    "best_bottle_price_usd": 470,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-carmina-edp",
@@ -4035,7 +4035,7 @@
    "best_bottle_price_usd": 304,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Liberty London (US site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-fleurissimo-edp",
@@ -4049,7 +4049,7 @@
    "best_bottle_price_usd": 460,
    "best_bottle_ml": 73.9,
    "best_bottle_retailer": "Dillards",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-green-irish-tweed-edp",
@@ -4063,7 +4063,7 @@
    "best_bottle_price_usd": 378,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Niche Beauty",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-love-in-white-edp",
@@ -4091,7 +4091,7 @@
    "best_bottle_price_usd": 244,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Liberty London (US site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-royal-water-edp",
@@ -4105,7 +4105,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-silver-mountain-water-edp",
@@ -4119,7 +4119,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-spice-and-wood-edp",
@@ -4147,7 +4147,7 @@
    "best_bottle_price_usd": 470,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-viking",
@@ -4161,7 +4161,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-virgin-island-water",
@@ -4175,7 +4175,7 @@
    "best_bottle_price_usd": 430,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-crimson-rocks-edp",
@@ -4217,7 +4217,7 @@
    "best_bottle_price_usd": 295,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "versace-crystal-noir-edp",
@@ -4315,7 +4315,7 @@
    "best_bottle_price_usd": 465,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "kajal-dahab-edp",
@@ -4483,7 +4483,7 @@
    "best_bottle_price_usd": 340,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-daphne-bouquet-edp",
@@ -4553,7 +4553,7 @@
    "best_bottle_price_usd": 330,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-de-profundis-edp",
@@ -4707,7 +4707,7 @@
    "best_bottle_price_usd": 235,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "haute-fragrance-company-devils-intrigue-edp",
@@ -4875,7 +4875,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "diptyque-do-son-edt",
@@ -5309,7 +5309,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-ecrin-de-fumee-edp",
@@ -5407,7 +5407,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-eleventh-hour-edp",
@@ -5589,7 +5589,7 @@
    "best_bottle_price_usd": 395,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "endymion",
@@ -5603,7 +5603,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-endymion-concentre-edp",
@@ -5701,7 +5701,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-epic-woman-edp",
@@ -5757,7 +5757,7 @@
    "best_bottle_price_usd": 360,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "erba-pura-edp",
@@ -5771,7 +5771,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-erolfa-edp",
@@ -5785,7 +5785,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "versace-eros-edp",
@@ -6135,7 +6135,7 @@
    "best_bottle_price_usd": 260,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Neiman Marcus",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nishane-fan-your-flames-x-extrait",
@@ -6191,7 +6191,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "jimmy-choo-fever-edp",
@@ -6317,7 +6317,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-fils-de-joie-edp",
@@ -6373,7 +6373,7 @@
    "best_bottle_price_usd": 208.25,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Liberty London (US site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "diptyque-fleur-de-peau-edp",
@@ -6723,7 +6723,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-fumerie-turque-edp",
@@ -6765,7 +6765,7 @@
    "best_bottle_price_usd": 330,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Serge Lutens",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "gaiac-10",
@@ -6779,7 +6779,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "le-labo-gaiac-10-edp",
@@ -6793,7 +6793,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-galloway-edp",
@@ -6877,7 +6877,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "gentle-fluidity-silver-edp",
@@ -6891,7 +6891,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "givenchy-gentleman-edp",
@@ -6933,7 +6933,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "stephane-humbert-lucas-god-of-fire-edp",
@@ -6989,7 +6989,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "gold-immortals-by-ex-nihilo",
@@ -7031,7 +7031,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-gold-prestigium-edp",
@@ -7129,7 +7129,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "carolina-herrera-good-girl-supreme-edp",
@@ -7157,7 +7157,7 @@
    "best_bottle_price_usd": 285,
    "best_bottle_ml": 73.9,
    "best_bottle_retailer": "Bluemercury",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "bond-no-9-greenwich-village-edp",
@@ -7241,7 +7241,7 @@
    "best_bottle_price_usd": 395,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Serge Lutens (brand site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "dior-gris-dior-edp",
@@ -7353,7 +7353,7 @@
    "best_bottle_price_usd": 235,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Bluemercury",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-habdan-edp",
@@ -7381,7 +7381,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nishane-hacivat-oud-extrait",
@@ -7409,7 +7409,7 @@
    "best_bottle_price_usd": 138,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "MicroPerfumes",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "hacivat-x-by-nishane",
@@ -7451,7 +7451,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-hamdani-edp",
@@ -7563,7 +7563,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "high-frequency-edp",
@@ -7577,7 +7577,7 @@
    "best_bottle_price_usd": 420,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-highgrove-bouquet-edp",
@@ -7605,7 +7605,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-hindu-kush-edp",
@@ -7773,7 +7773,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-hope-edp",
@@ -8025,7 +8025,7 @@
    "best_bottle_price_usd": 235,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-instant-crush-edp",
@@ -8102,14 +8102,14 @@
    "name": "Interlude 53",
    "house": "Amouage",
    "url": "https://www.blindbuyguide.com/scents/amouage-interlude-53-extrait/",
-   "lowest_sample_usd": 8.99,
-   "lowest_sample_ml": 1,
+   "lowest_sample_usd": 44.99,
+   "lowest_sample_ml": 5,
    "lowest_sample_retailer": "Scent Split",
    "best_in_stock_bottle_usd_per_ml": 5.5,
    "best_bottle_price_usd": 550,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-interlude-black-iris-man-edp",
@@ -8235,7 +8235,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-iris-debonair-edp",
@@ -8333,7 +8333,7 @@
    "best_bottle_price_usd": 690,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "roja-isola-blu-edp",
@@ -8473,7 +8473,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-jasmin-exclusif-edp",
@@ -8543,7 +8543,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-jubilation-40-extrait",
@@ -8599,7 +8599,7 @@
    "best_bottle_price_usd": 400,
    "best_bottle_ml": 125,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nishane-karagoz-extrait",
@@ -8725,7 +8725,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "roja-kuwait-extrait",
@@ -8879,7 +8879,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "prada-lhomme-edt",
@@ -8963,7 +8963,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "diptyque-lombre-dans-leau-edt",
@@ -9047,7 +9047,7 @@
    "best_bottle_price_usd": 295,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "prada-la-femme-edp",
@@ -9075,7 +9075,7 @@
    "best_bottle_price_usd": 330,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Serge Lutens",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-la-fille-tour-de-fer-edp",
@@ -9187,7 +9187,7 @@
    "best_bottle_price_usd": 235,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "lancome-la-vie-est-belle-edp",
@@ -9327,7 +9327,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-laylati-edp",
@@ -9733,7 +9733,7 @@
    "best_bottle_price_usd": 430,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "dolce-and-gabbana-light-blue-edt",
@@ -9845,7 +9845,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-lipstick-rose-edp",
@@ -9859,7 +9859,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-liquid-love-edp",
@@ -9943,7 +9943,7 @@
    "best_bottle_price_usd": 325,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-louve-edp",
@@ -10069,7 +10069,7 @@
    "best_bottle_price_usd": 295,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-lp-no-9-for-men-edt",
@@ -10139,7 +10139,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "penhaligons-luna-edt",
@@ -10279,7 +10279,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-luxor-edp",
@@ -10335,7 +10335,7 @@
    "best_bottle_price_usd": 208.25,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Liberty London (US site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-lys-mediterranee-edp",
@@ -10349,7 +10349,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-lhumaniste-extreme-edp",
@@ -10405,7 +10405,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "grand-soir-edp",
@@ -10419,7 +10419,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "maison-margiela-replica-bubble-bath-edt",
@@ -10433,7 +10433,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "maison-margiela-replica-lazy-sunday-morning-edt",
@@ -10447,7 +10447,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-malesia-edp",
@@ -10615,7 +10615,7 @@
    "best_bottle_price_usd": 265,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-material-edp",
@@ -10699,7 +10699,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-melody-of-the-sun-extrait",
@@ -10825,7 +10825,7 @@
    "best_bottle_price_usd": 470,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "jo-malone-mimosa-and-cardamom-edc",
@@ -10965,7 +10965,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-mojave-ghost-alcohol-free-edp",
@@ -10993,7 +10993,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "escentric-molecules-molecule-01-edt",
@@ -11315,7 +11315,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "muscs-koublai-khan-edp",
@@ -11329,7 +11329,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-muse-edp",
@@ -11413,7 +11413,7 @@
    "best_bottle_price_usd": 430,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nishane-muskane-extrait",
@@ -11651,7 +11651,7 @@
    "best_bottle_price_usd": 420,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nasomatto-narcotic-venus-extrait",
@@ -11721,7 +11721,7 @@
    "best_bottle_price_usd": 322,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "guerlain-neroli-outrenoir-edp",
@@ -12001,7 +12001,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-noir-pour-femme-edp",
@@ -12029,7 +12029,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-northern-love-edp",
@@ -12127,7 +12127,7 @@
    "best_bottle_price_usd": 400,
    "best_bottle_ml": 125,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "calvin-klein-obsession-edp",
@@ -12323,7 +12323,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "diptyque-opsis-edp",
@@ -12491,7 +12491,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-original-vetiver-edp",
@@ -12505,7 +12505,7 @@
    "best_bottle_price_usd": 378,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Niche Beauty",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tiziana-terenzi-orion-extrait",
@@ -12589,7 +12589,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "oud-27-edp",
@@ -12603,7 +12603,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-oud-edp",
@@ -12645,7 +12645,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "initio-oud-for-greatness-neo-edp",
@@ -12673,7 +12673,7 @@
    "best_bottle_price_usd": 435,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-oud-immortel-edp",
@@ -12729,7 +12729,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "diptyque-oud-palao-edp",
@@ -12757,7 +12757,7 @@
    "best_bottle_price_usd": 584,
    "best_bottle_ml": 200,
    "best_bottle_retailer": "Niche Beauty",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-oud-satin-mood-extrait",
@@ -12771,7 +12771,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "oud-silk-mood-extrait",
@@ -12785,7 +12785,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-oud-velvet-mood-extrait",
@@ -12799,7 +12799,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-oud-voyager-edp",
@@ -12827,7 +12827,7 @@
    "best_bottle_price_usd": 445,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-oud-wood-parfum",
@@ -12995,7 +12995,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-p-33-edp",
@@ -13135,7 +13135,7 @@
    "best_bottle_price_usd": 430,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nasomatto-pardon-extrait",
@@ -13191,7 +13191,7 @@
    "best_bottle_price_usd": 410,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "layton",
@@ -13205,7 +13205,7 @@
    "best_bottle_price_usd": 400,
    "best_bottle_ml": 125,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "patchouli-24-edp",
@@ -13219,7 +13219,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-patchouli-absolu-extrait",
@@ -13317,7 +13317,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-pegasus-exclusif-extrait",
@@ -13345,7 +13345,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "blenheim-bouquet-edt",
@@ -13359,7 +13359,7 @@
    "best_bottle_price_usd": 210,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Penhaligon's (brand site, US)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "halfeti-edp",
@@ -13373,7 +13373,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "juniper-sling-edt",
@@ -13387,7 +13387,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "sartorial-edt",
@@ -13401,7 +13401,7 @@
    "best_bottle_price_usd": 210,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Penhaligon's (brand site, US)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "jo-malone-peony-and-blush-suede-edt",
@@ -13429,7 +13429,7 @@
    "best_bottle_price_usd": 250,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Fragrances Line",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "marc-jacobs-perfect-edp",
@@ -13485,7 +13485,7 @@
    "best_bottle_price_usd": 275,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "rabanne-phantom-edt",
@@ -13541,7 +13541,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "givenchy-pi-edt",
@@ -13779,7 +13779,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-portrayal-man-edp",
@@ -13905,7 +13905,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-precious-oud-edp",
@@ -13947,7 +13947,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "maison-margiela-promenade-in-the-gardens-edt",
@@ -13989,7 +13989,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "narciso-rodriguez-pure-musc-edp",
@@ -14059,7 +14059,7 @@
    "best_bottle_price_usd": 340,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-purpose-50-extrait",
@@ -14108,14 +14108,14 @@
    "name": "Queen of Silk",
    "house": "Creed",
    "url": "https://www.blindbuyguide.com/scents/creed-queen-of-silk-edp/",
-   "lowest_sample_usd": 7.99,
-   "lowest_sample_ml": 0.75,
-   "lowest_sample_retailer": "MicroPerfumes",
+   "lowest_sample_usd": null,
+   "lowest_sample_ml": null,
+   "lowest_sample_retailer": null,
    "best_in_stock_bottle_usd_per_ml": 6.13,
    "best_bottle_price_usd": 460,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-14"
   },
   {
    "slug": "mind-games-queening-extrait",
@@ -14220,14 +14220,14 @@
    "name": "Reflection 45",
    "house": "Amouage",
    "url": "https://www.blindbuyguide.com/scents/amouage-reflection-45-extrait/",
-   "lowest_sample_usd": 39.99,
-   "lowest_sample_ml": 5,
+   "lowest_sample_usd": 8.99,
+   "lowest_sample_ml": 1,
    "lowest_sample_retailer": "Scent Split",
    "best_in_stock_bottle_usd_per_ml": 5.5,
    "best_bottle_price_usd": 550,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "amouage-reflection-man-edp",
@@ -14241,7 +14241,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "reflection-woman-edp",
@@ -14255,7 +14255,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mfk-reflets-dambre-edp",
@@ -14283,7 +14283,7 @@
    "best_bottle_price_usd": 280,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-reine-de-nuit-extrait",
@@ -14311,7 +14311,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-autumn-vibes-edt",
@@ -14325,7 +14325,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-beach-walk-edt",
@@ -14339,7 +14339,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-by-the-fireplace-edt",
@@ -14353,7 +14353,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-coffee-break-edt",
@@ -14367,7 +14367,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-jazz-club-edt",
@@ -14381,7 +14381,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-under-the-lemon-trees-edt",
@@ -14395,7 +14395,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "replica-whispers-in-the-library-edt",
@@ -14409,7 +14409,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-richwood-edp",
@@ -14451,7 +14451,7 @@
    "best_bottle_price_usd": 380,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Neiman Marcus",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "rolling-in-love-edp",
@@ -14465,7 +14465,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "ralph-lauren-romance-edp",
@@ -14507,7 +14507,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-rose-damalfi-edp",
@@ -14591,7 +14591,7 @@
    "best_bottle_price_usd": 280,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-rose-of-no-mans-land-edp",
@@ -14703,7 +14703,7 @@
    "best_bottle_price_usd": 180,
    "best_bottle_ml": 120,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "byredo-rouge-chaotique-extrait",
@@ -14717,7 +14717,7 @@
    "best_bottle_price_usd": 465,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "atelier-des-ors-rouge-saray-edp",
@@ -14773,7 +14773,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-royal-princess-oud-edp",
@@ -14829,7 +14829,7 @@
    "best_bottle_price_usd": 295,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-safanad-edp",
@@ -14955,7 +14955,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "santal-blanc-edp",
@@ -15179,7 +15179,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-selection-verte-edp",
@@ -15207,7 +15207,7 @@
    "best_bottle_price_usd": 475,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-chergui-edp",
@@ -15249,7 +15249,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "guerlain-shalimar-edp",
@@ -15333,7 +15333,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-sidi-bel-abbes-extrait",
@@ -15431,7 +15431,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "kilian-smoke-for-the-soul-edp",
@@ -15529,7 +15529,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-soleil-neige-parfum",
@@ -15809,7 +15809,7 @@
    "best_bottle_price_usd": 267.75,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Liberty London (US site)",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "kilian-straight-to-heaven-splash-of-lemon-edp",
@@ -15935,7 +15935,7 @@
    "best_bottle_price_usd": 420,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "nishane-sultan-vetiver-extrait",
@@ -15991,7 +15991,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "elizabeth-arden-sunflowers-edt",
@@ -16033,7 +16033,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "super-cedar-edp",
@@ -16047,7 +16047,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-superstitious-edp",
@@ -16187,7 +16187,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "diptyque-tam-dao-edt",
@@ -16705,7 +16705,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "roja-ti-amo-edp",
@@ -16761,7 +16761,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-tobacco-oud-intense-edp",
@@ -16831,7 +16831,7 @@
    "best_bottle_price_usd": 210,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-bois-pacifique-edp",
@@ -16845,21 +16845,21 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-cherry-smoke-edp",
    "name": "Tom Ford Cherry Smoke Eau de Parfum",
    "house": "Tom Ford (Private Blend)",
    "url": "https://www.blindbuyguide.com/scents/tom-ford-cherry-smoke-edp/",
-   "lowest_sample_usd": 11.99,
+   "lowest_sample_usd": 14.99,
    "lowest_sample_ml": 1,
-   "lowest_sample_retailer": "Scent Split",
+   "lowest_sample_retailer": "Fragrances Line",
    "best_in_stock_bottle_usd_per_ml": 8.1,
    "best_bottle_price_usd": 405,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-costa-azzurra-edp",
@@ -16873,7 +16873,7 @@
    "best_bottle_price_usd": 165,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Bluemercury",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-fleur-de-chine-edp",
@@ -16887,7 +16887,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-fleur-de-portofino-edp",
@@ -16901,7 +16901,7 @@
    "best_bottle_price_usd": 295,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-japon-noir-edp",
@@ -16915,7 +16915,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-jasmin-rouge-edp",
@@ -16929,7 +16929,7 @@
    "best_bottle_price_usd": 300,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-lost-cherry-edp",
@@ -16943,7 +16943,7 @@
    "best_bottle_price_usd": 405,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Bergdorf Goodman",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-neroli-portofino-edp",
@@ -16957,7 +16957,7 @@
    "best_bottle_price_usd": 445,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-noir-de-noir-edp",
@@ -16971,7 +16971,7 @@
    "best_bottle_price_usd": 300,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Bergdorf Goodman",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "ombre-leather-edp",
@@ -16985,7 +16985,7 @@
    "best_bottle_price_usd": 250,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-rose-de-chine-edp",
@@ -16999,7 +16999,7 @@
    "best_bottle_price_usd": 295,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Scent Split",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-soleil-blanc-edp",
@@ -17013,7 +17013,7 @@
    "best_bottle_price_usd": 300,
    "best_bottle_ml": 50,
    "best_bottle_retailer": "Bluemercury",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-tobacco-vanille-edp",
@@ -17027,7 +17027,7 @@
    "best_bottle_price_usd": 445,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Scentsplit",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-tuscan-leather-edp",
@@ -17041,7 +17041,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-vanille-fatale-edp",
@@ -17055,7 +17055,7 @@
    "best_bottle_price_usd": 265,
    "best_bottle_ml": 47.3,
    "best_bottle_retailer": "Bluemercury",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "tom-ford-venetian-bergamot-edp",
@@ -17069,7 +17069,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "le-labo-tonka-25-edp",
@@ -17139,7 +17139,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "xerjoff-torino22-edp",
@@ -17335,7 +17335,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "serge-lutens-tubereuse-criminelle-edp",
@@ -17503,7 +17503,7 @@
    "best_bottle_price_usd": 330,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Serge Lutens",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "hermes-un-jardin-sur-le-nil-edt",
@@ -17573,7 +17573,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "roja-united-arab-emirates-extrait",
@@ -17797,7 +17797,7 @@
    "best_bottle_price_usd": 410,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Neiman Marcus",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "parfums-de-marly-valaya-exclusif-edp",
@@ -17937,7 +17937,7 @@
    "best_bottle_price_usd": 465,
    "best_bottle_ml": 70,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-vanille-exclusive-edp",
@@ -18091,7 +18091,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "frederic-malle-vetiver-extraordinaire-edp",
@@ -18378,14 +18378,14 @@
    "name": "Whispers in the Library Eau de Parfum",
    "house": "Maison Margiela",
    "url": "https://www.blindbuyguide.com/scents/maison-margiela-whispers-in-the-library-edp/",
-   "lowest_sample_usd": 8.99,
-   "lowest_sample_ml": 1,
-   "lowest_sample_retailer": "Fragrances Line",
+   "lowest_sample_usd": null,
+   "lowest_sample_ml": null,
+   "lowest_sample_retailer": null,
    "best_in_stock_bottle_usd_per_ml": null,
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-19"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-white-amber-edp",
@@ -18511,21 +18511,21 @@
    "best_bottle_price_usd": 420,
    "best_bottle_ml": 90,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-wild-vetiver-edp",
    "name": "Wild Vetiver",
    "house": "Creed",
    "url": "https://www.blindbuyguide.com/scents/creed-wild-vetiver-edp/",
-   "lowest_sample_usd": 8.99,
+   "lowest_sample_usd": 7.19,
    "lowest_sample_ml": 0.75,
    "lowest_sample_retailer": "MicroPerfumes",
    "best_in_stock_bottle_usd_per_ml": 5.1,
    "best_bottle_price_usd": 510,
    "best_bottle_ml": 100,
    "best_bottle_retailer": "Luckyscent",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "creed-wind-flowers-edp",
@@ -18539,7 +18539,7 @@
    "best_bottle_price_usd": 304,
    "best_bottle_ml": 75,
    "best_bottle_retailer": "Liberty London",
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "mancera-wind-wood-edp",
@@ -18679,7 +18679,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   },
   {
    "slug": "m-micallef-ylang-in-gold-edp",
@@ -18749,7 +18749,7 @@
    "best_bottle_price_usd": null,
    "best_bottle_ml": null,
    "best_bottle_retailer": null,
-   "date_checked": "2026-11-23"
+   "date_checked": "2026-11-30"
   }
  ]
 }
