@@ -29,7 +29,7 @@ ${comp.length||lv?`<div class="ws-row">${comp.length?`<div><b>The common complai
 
 // "What Reddit says": blind-buy consensus from Reddit threads we read (d.reddit in the community file).
 // Counts are comments that took a side in the threads listed; nothing is extrapolated.
-export function redditSection(d){ const r=d&&d.reddit; if(!r||!r.answer) return '';
+export function redditSection(d,cta=''){ const r=d&&d.reddit; if(!r||!r.answer) return '';
   const th=(r.threads||[]).map(i=>(d.sources||[])[i]).filter(s=>s&&s.url);
   const n=r.took_a_side||0, sf=r.sample_first||0, pct=n?Math.round(sf/n*100):0;
   const comp=(d.complaints||[]).filter(Boolean), pr=(r.praise||[]).filter(Boolean);
@@ -38,5 +38,5 @@ export function redditSection(d){ const r=d&&d.reddit; if(!r||!r.answer) return 
 <p class="rs-a">${esc(r.answer)}</p>
 ${n?`<p class="rs-n"><b>${sf} of ${n}</b> commenters who took a side said sample first (${pct}%).</p><div class="rs-bar" role="img" aria-label="${sf} of ${n} said sample first"><i style="width:${pct}%"></i></div>${r.tally_note?`<p class="rs-note">${esc(r.tally_note)}</p>`:''}`:''}
 ${comp.length||pr.length?`<div class="rs-cols">${pr.length?`<div><b>What fans say</b><ul>${pr.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${comp.length?`<div><b>The common complaints</b><ul>${comp.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}</div>`:''}
-${r.advice?`<p class="rs-adv">${esc(r.advice)}</p>`:''}
+${r.advice?`<p class="rs-adv">${esc(r.advice)}</p>`:''}${cta?`<p class="rs-adv">${cta}</p>`:''}
 <div class="ws-src">Our tally of ${read} comments in ${th.length} Reddit thread${th.length===1?'':'s'}, read ${esc(d.checked||'')}. We report what commenters say; we haven't worn it ourselves.${th.length?` <details><summary>Threads</summary><ul>${th.map(s=>`<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.site||'')}${s.title?': '+esc(s.title):''}</a></li>`).join('')}</ul></details>`:''}</div></section>`; }

@@ -1,0 +1,149 @@
+{
+  "slug": "blind-buy-safe-gifts",
+  "year": 2026,
+  "published": "2026-12-01",
+  "title": "Blind-buy-safe fragrance gifts 2026, from fresh to warm",
+  "seo_title": "Blind-buy-safe perfume gifts 2026: the lower-risk 15",
+  "h1": "Blind-buy-safe gifts, from fresh to warm",
+  "dek": "Fifteen fragrances wearers mostly agree on, grouped by style, with how long wearers say they last, how far they carry, and the sample that confirms you guessed right.",
+  "answer": "No bottle is truly blind-buy safe on someone else's skin. The lowest-risk gifts are scents that wearers mostly agree on, given with a sample first or a gift receipt. These fifteen are the ones our wearer research rated least divisive, from fresh to warm.",
+  "method": "Every pick comes from our reading of wearer comments on Reddit, Basenotes, Fragrantica and TikTok for 25 popular scents. We left out every scent where opinion is sharply split (Baccarat Rouge 540, Santal 33, Tobacco Vanille and Lost Cherry among them). Longevity and trail are what wearers report, not our own wear test. Prices are live from our library and dated on each card.",
+  "safest": "A discovery set: the recipient tests five or so minis and picks the bottle. Our two buy-verdict sets are below.",
+  "safest_links": [
+    [
+      "Tom Ford Private Blend Luxe Discovery Set",
+      "/guides/is-tom-ford-private-blend-luxe-discovery-set-worth-it/"
+    ],
+    [
+      "Creed Men's 5-Piece Discovery Set",
+      "/guides/is-creed-mens-5-piece-discovery-set-worth-it/"
+    ]
+  ],
+  "groups": [
+    {
+      "id": "fresh",
+      "title": "Fresh and clean",
+      "note": "Citrus, green and herbal. The easiest gifts for someone whose taste you don't know.",
+      "picks": [
+        {
+          "slug": "tom-ford-neroli-portofino-edp",
+          "why": "Bergamot, neroli and lavender: a polished citrus for warm weather.",
+          "longevity": "Short: most report 1 to 3 hours",
+          "trail": "Soft and close"
+        },
+        {
+          "slug": "creed-green-irish-tweed-edp",
+          "why": "Lemon, peppermint, lavender and oakmoss: the clean green classic.",
+          "longevity": "Split: 3 to 9 hours",
+          "trail": "Good for an hour or two, then close"
+        }
+      ]
+    },
+    {
+      "id": "soft",
+      "title": "Soft and skin-close",
+      "note": "Quiet musks and airy florals for someone who hates being noticed first.",
+      "picks": [
+        {
+          "slug": "bal-d-afrique",
+          "why": "Marigold, violet and cedar: airy, warm and understated.",
+          "longevity": "Short: most report 2 to 5 hours",
+          "trail": "Light, close-range"
+        },
+        {
+          "slug": "mojave-ghost-edp",
+          "why": "Ambrette, magnolia and sandalwood: a musky floral that sits near the skin.",
+          "longevity": "Thin data: 4 to 5 hours for some",
+          "trail": "Settles close"
+        }
+      ]
+    },
+    {
+      "id": "fruity",
+      "title": "Fruity and floral",
+      "note": "Bright fruit and rose for someone who likes to be complimented.",
+      "picks": [
+        {
+          "slug": "creed-aventus",
+          "why": "Pineapple, blackcurrant and birch: the famous fruity crowd-pleaser.",
+          "longevity": "Most report 6 to 10 hours",
+          "trail": "Strong early, then softer"
+        },
+        {
+          "slug": "delina-edp",
+          "why": "Lychee, rhubarb and Turkish rose with vanilla: pink and sweet.",
+          "longevity": "Called long-lasting",
+          "trail": "Often room-noticeable"
+        }
+      ]
+    },
+    {
+      "id": "woody",
+      "title": "Woody and spiced",
+      "note": "Cardamom, woods and leather for someone who dresses in navy and camel.",
+      "picks": [
+        {
+          "slug": "layton",
+          "why": "Apple, lavender and cardamom over vanilla and woods.",
+          "longevity": "Most report 8 to 12 hours",
+          "trail": "Loud early, then closer"
+        },
+        {
+          "slug": "tom-ford-oud-wood",
+          "why": "Rosewood, cardamom and oud on tonka and vanilla: the polite oud.",
+          "longevity": "Split: 4 to 9 hours",
+          "trail": "Soft to moderate"
+        },
+        {
+          "slug": "ombre-leather-edp",
+          "why": "Cardamom, jasmine and leather: the wearable leather.",
+          "longevity": "Most report 8 to 12 hours",
+          "trail": "Reports mixed"
+        },
+        {
+          "slug": "portrait-of-a-lady",
+          "why": "Turkish rose, raspberry and patchouli: the dramatic rose.",
+          "longevity": "Most report 8 to 14 hours",
+          "trail": "Strong to room-filling"
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "title": "Warm and ambery",
+      "note": "Amber, honey, tobacco and booze for winter evenings.",
+      "picks": [
+        {
+          "slug": "grand-soir-edp",
+          "why": "Labdanum, benzoin, tonka and vanilla: a pure, glowing amber.",
+          "longevity": "Most report 8 to 14 hours",
+          "trail": "Moderate to strong in cool weather"
+        },
+        {
+          "slug": "xerjoff-naxos-edp",
+          "why": "Lavender, honey and tobacco leaf over tonka and vanilla.",
+          "longevity": "Many report 8 to 12+ hours",
+          "trail": "Moderate, settles close"
+        },
+        {
+          "slug": "herod-edp",
+          "why": "Cinnamon, tobacco leaves and frankincense on vanilla.",
+          "longevity": "Most report 8 to 11 hours",
+          "trail": "Strong opening, then moderate"
+        },
+        {
+          "slug": "replica-jazz-club-edt",
+          "why": "Rum, tobacco leaf and vanilla bean: the boozy lounge.",
+          "longevity": "Split: 2 to 10 hours",
+          "trail": "Moderate and close"
+        },
+        {
+          "slug": "angels-share-edp",
+          "why": "Cognac, cinnamon and praline: dessert by the fire.",
+          "longevity": "Most report 8 to 12 hours",
+          "trail": "Heavy early, go light"
+        }
+      ]
+    }
+  ]
+}
