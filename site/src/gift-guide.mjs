@@ -54,6 +54,7 @@ ${m?`<p class="gg-price"><b>${b.map(o=>`${money(o.price)}</b> <span>${sizeTxt(o.
 <header class="gg-hero"><p class="eyebrow">Gift guide · ${G.year}</p><h1>${esc(G.h1)}</h1><p class="lede">${esc(G.dek)}</p><p class="gg-stamp">Prices checked ${esc(asOf)} at authorized retailers · <a href="${BASE}/methodology/">How we track prices</a></p>
 <div class="gg-strip" aria-hidden="true">${hero.map(s=>bottle(s,'')).join('')}</div></header>
 <p class="verdict"><strong>Short answer:</strong> ${esc(G.answer)}</p>
+<p class="gg-stamp">Worried about guessing wrong? <a href="${BASE}/gift-guide/blind-buy-safe-gifts/">See the blind-buy-safe gifts, from fresh to warm &rarr;</a></p>
 <nav class="gg-toc" aria-label="In this guide">${toc.map(([id,l])=>`<a href="#${esc(id)}">${esc(l)}</a>`).join('')}</nav>
 <section class="gg-sec gg-rules"><p class="eyebrow">Before you buy</p><h2>Five rules for gifting fragrance</h2><ol>${G.rules.map(([h,t])=>`<li><b>${esc(h)}</b> ${esc(t)}</li>`).join('')}</ol></section>
 ${lead('get-the-pdf')}
@@ -121,6 +122,6 @@ export function giftPromo({bySlug,bottle,BASE,esc,contentDir,now=new Date()}){
 .ggp-b{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.ggp-b .bottle{margin:0;width:100%;height:auto;aspect-ratio:3/4;border-radius:2px}
 @media(max-width:700px){.ggp{grid-template-columns:1fr;padding:22px 18px;gap:18px}.ggp-b{order:-1}}</style>
 <section class="ggp" aria-labelledby="ggp-h"><div><p class="eyebrow">New · The ${G.year} gift guide</p><h2 id="ggp-h">Give fragrance without guessing.</h2><p>${n} bottles worth giving, sorted by who you're shopping for, with today's prices at authorized retailers. Plus the sample-set trick that means you never pick wrong, and a free printable with a snoop sheet for working out their taste.</p>
-<p class="ggp-acts"><a class="btn" href="${BASE}/gift-guide/">Open the gift guide</a><a href="${BASE}/gift-guide/#get-the-pdf">Get the free printable &rarr;</a></p></div>
+<p class="ggp-acts"><a class="btn" href="${BASE}/gift-guide/">Open the gift guide</a><a href="${BASE}/gift-guide/#get-the-pdf">Get the free printable &rarr;</a><a href="${BASE}/gift-guide/blind-buy-safe-gifts/">Blind-buy-safe gifts &rarr;</a></p></div>
 <a class="ggp-b" href="${BASE}/gift-guide/" aria-label="Open the gift guide">${show.map(s=>bottle(s,'')).join('')}</a></section>`;
 }

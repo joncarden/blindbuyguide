@@ -182,6 +182,20 @@
       "baccarat-rouge-540-edp",
       "creed-aventus",
       "frederic-malle-musc-ravageur-edp"
-    ]
+    ],
+    "titleOverrides": {
+      "_note": "2026-12-01 CTR fixes for pages at position 6-10 with 0 clicks. {from} {ml} {shop} = live primary sample; an override using them is skipped when no live sample exists.",
+      "ormonde-jayne-vanilla-aube-edp": {
+        "title": "Vanilla Aube sample from {from}: worth a full bottle?",
+        "desc": "Ormonde Jayne Vanilla Aube samples from {from} ({ml} ml at {shop}). Pepper, pistachio and fig over sandalwood and vanilla. Our verdict: sample first; nutty vanillas are crowded territory."
+      },
+      "xerjoff-naxos-edp": {
+        "title": "Xerjoff Naxos: safe blind buy? Only if you love honeyed tobacco",
+        "desc": "Safe blind buy? Only if you already love honeyed tobacco and lavender; sample first if sweet scents tire you. Samples from {from} ({ml} ml at {shop})."
+      },
+      "replica-by-the-fireplace-edt": {
+        "desc": "Safe blind buy? Reddit says no: 20 of 31 commenters who took a side said sample first. Smoky chestnut, clove and vanilla. Samples from {from} ({ml} ml at {shop})."
+      }
+    }
   }
 }
