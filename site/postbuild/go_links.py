@@ -127,9 +127,10 @@ def main():
     rp = os.path.join(ROOT, 'robots.txt')
     if os.path.exists(rp):
         r = open(rp, encoding='utf-8').read()
-        if 'Disallow: /go/' not in r:
-            r = re.sub(r'(User-agent: \*\n)', r'\1Disallow: /go/\n', r, count=1)
-            open(rp, 'w', encoding='utf-8').write(r)
+        # Every named group (Googlebot, Bingbot...) overrides '*', so each needs its own rule.
+        r2 = re.sub(r'(User-agent: [^\n]+\n)(?!Disallow: /go/)', r'\1Disallow: /go/\n', r)
+        if r2 != r:
+            open(rp, 'w', encoding='utf-8').write(r2)
     print(f'go_links: {changed_files} pages rewritten, {len(pages)} /go/ pages')
 
 

@@ -1,56 +1,74 @@
 # AI answer engines and search crawlers are welcome. Cite us.
 User-agent: GPTBot
+Disallow: /go/
 Allow: /
 
 User-agent: OAI-SearchBot
+Disallow: /go/
 Allow: /
 
 User-agent: ChatGPT-User
+Disallow: /go/
 Allow: /
 
 User-agent: ClaudeBot
+Disallow: /go/
 Allow: /
 
 User-agent: Claude-SearchBot
+Disallow: /go/
 Allow: /
 
 User-agent: Claude-User
+Disallow: /go/
 Allow: /
 
 User-agent: PerplexityBot
+Disallow: /go/
 Allow: /
 
 User-agent: Perplexity-User
+Disallow: /go/
 Allow: /
 
 User-agent: Google-Extended
+Disallow: /go/
 Allow: /
 
 User-agent: Applebot-Extended
+Disallow: /go/
 Allow: /
 
 User-agent: Applebot
+Disallow: /go/
 Allow: /
 
 User-agent: Bingbot
+Disallow: /go/
 Allow: /
 
 User-agent: Googlebot
+Disallow: /go/
 Allow: /
 
 User-agent: CCBot
+Disallow: /go/
 Allow: /
 
 User-agent: Meta-ExternalAgent
+Disallow: /go/
 Allow: /
 
 User-agent: Amazonbot
+Disallow: /go/
 Allow: /
 
 User-agent: DuckAssistBot
+Disallow: /go/
 Allow: /
 
 User-agent: MistralAI-User
+Disallow: /go/
 Allow: /
 
 User-agent: *

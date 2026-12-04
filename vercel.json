@@ -21,5 +21,16 @@
       "destination": "https://www.blindbuyguide.com/:path*",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/go/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }
