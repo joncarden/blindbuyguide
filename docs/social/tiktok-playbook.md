@@ -19,7 +19,7 @@ Other candidates: first niche fragrance, building a 3–5 bottle wardrobe, findi
 Each situation = a series. Keep only situations we've seen in real comments/Reddit; cut ones AI invents.
 
 ## Step 2 — Account
-- Decision pending (Jon): brand account (@blindbuyguide) vs persona account (a person in the niche, e.g. "stopped wasting money on blind buys").
+- @blindbuyguide is taken on TikTok (Dec 4, 2026). Handle shortlist and Business-account note: `docs/social/video-sprint/README.md`.
 - If persona: name/pfp of a person and a vibe, bio says who it's for in 2 seconds, post a few slideshows with no site mention first, then bring the site in on slide 4.
 - Voice: copy how fragrance commenters talk (from comments under hook-bank posts) — their words, slang, complaints.
 - No fake review-style posts with made-up results; those read as ads and get flagged.
