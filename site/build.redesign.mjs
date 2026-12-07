@@ -572,3 +572,5 @@ console.log(`built ${scents.length} scents${usingSample?' (sample data)':''} -> 
 execFileSync('python3', [new URL('./aeo/apply_aeo.py', import.meta.url).pathname, out], { stdio: 'inherit' });
 // ---- outbound click counting: sponsored non-Amazon links -> /go/<shop>/<page>/<id>/ (free Vercel analytics counts them)
 execFileSync('python3', [new URL('./postbuild/go_links.py', import.meta.url).pathname, out], { stdio: 'inherit' });
+// Blind-buy checker /check/ (needs the /go/ links above): data/check.json, page, entry links, sitemap
+execFileSync('python3', [new URL('./postbuild/check_tool.py', import.meta.url).pathname, out, process.env.CONTENT||'/mnt/project-files/content/'], { stdio: 'inherit' });
