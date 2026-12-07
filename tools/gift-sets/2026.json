@@ -1,7 +1,7 @@
 {
  "year": 2026,
- "checked": "2026-11-19",
- "note": "Set prices read from retailer or brand pages on 2026-11-18 via free web fetch (no Firecrawl); price and stock rechecked 2026-11-19 by scrape. Component bottle prices come from the library at build time.",
+ "checked": "2026-12-07",
+ "note": "Set prices read from retailer or brand pages on 2026-11-18 via free web fetch (no Firecrawl); price and stock rechecked 2026-11-19 by scrape and 2026-12-07 on the retailer pages (Creed men's set now out of stock at Bluemercury; Tom Ford Luxe still out of stock; MFK still shows Add to Bag at $325). Component bottle prices come from the library at build time.",
  "sets": [
   {
    "slug": "creed-mens-5-piece-discovery-set",
@@ -11,8 +11,8 @@
    "retailer": "Bluemercury",
    "url": "https://www.bluemercury.com/products/creed-men-s-5-piece-discovery-set-limited-edition",
    "price": 380,
-   "stock": "in stock (listing notes a limit of 3 per order)",
-   "in_stock": true,
+   "stock": "out of stock (listing notes a limit of 3 per order)",
+   "in_stock": false,
    "items": [
      {"label": "Aventus Eau de Parfum", "ml": 9.8, "scent": "creed-aventus"},
      {"label": "Absolu Aventus Eau de Parfum", "ml": 9.8, "scent": null},
