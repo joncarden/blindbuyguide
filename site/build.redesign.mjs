@@ -128,7 +128,8 @@ for(const [dir,kind] of [['guides','guides'],['comparisons','compare']]){ const 
     if(kind==='guides'&&/^is-.*-worth-it$/.test(slug)&&list.length===1&&!GUIDE_FOR[list[0]]){ const ans=((m[1].match(/^answer:\s*(.*)$/m)||[])[1]||'').replace(/^["']|["']$/g,''); GUIDE_FOR[list[0]]={slug,answer:ans}; } }catch{} } }
 const KEEP = new Set(arr(SP.keepIndexed)), UP = new Set(arr(SP.upgradeSlugs));
 for(const s of scents){ const real=(s.prices.length||s.samples.length)&&(s.allNotes.length||s.verdictLine||s.advice);
-  s.noindex = SP.noindexThin!==false && !real && !REF.has(s.slug) && !GUIDE_FOR[s.slug] && !KEEP.has(s.slug) && !UP.has(s.slug); }
+  const core = REF.has(s.slug) || GUIDE_FOR[s.slug] || KEEP.has(s.slug) || UP.has(s.slug) || (SP.indexCoreOnly===true && loadWearers(s.slug));
+  s.noindex = !core && (SP.indexCoreOnly===true || (SP.noindexThin!==false && !real)); }
 const shortScent = s => String(s.name).replace(/\s+(Eau de Parfum|Eau de Toilette|Extrait de Parfum|Eau de Cologne|Parfum|Extrait|EDP|EDT)$/i,'').replace(/^Replica\s+/i,'').trim();
 const SAFE = {buy:'Yes',sample_first:'Sample first',skip:'Skip it'};
 const safeAnswer = s => { const p=s.primarySample, g=GUIDE_FOR[s.slug];
