@@ -150,7 +150,10 @@
       "giorgio-armani-acqua-di-gio-profondo-edp",
       "kilian-angels-share-on-the-rocks-edp",
       "amouage-lustre-extrait",
-      "angels-share-edp"
+      "angels-share-edp",
+      "parfums-de-marly-cassili-edp",
+      "roja-vetiver-pour-homme-parfum",
+      "azzaro-the-most-wanted-edp"
     ],
     "upgradeSlugs": [
       "bal-d-afrique",
@@ -196,6 +199,8 @@
       "replica-by-the-fireplace-edt": {
         "desc": "Safe blind buy? Reddit says no: 20 of 31 commenters who took a side said sample first. Smoky chestnut, clove and vanilla. Samples from {from} ({ml} ml at {shop})."
       }
-    }
+    },
+    "indexCoreOnly": true,
+    "_noteCore": "2026-12-07 (Jon approved, after the Nov 23-27 Google deindex): indexCoreOnly keeps only the quality core indexed. A scent page stays indexed only if a guide or comparison covers it, it has What wearers say data, or it is in keepIndexed/upgradeSlugs. All other scent pages get noindex,follow and leave the sitemap; they stay live. Reversible: set indexCoreOnly false. Read: docs/seo/daily-2026-12-07/prune.md."
   }
 }
