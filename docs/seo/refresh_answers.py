@@ -53,8 +53,12 @@ for f in sorted(gdir.glob('is-*-worth-it.md')):
     src = f.read_text(encoding='utf8')
     ans = fmval(src, 'answer')
     m = re.match(r'^(Safe blind buy\?[^.]*\.)\s*(.*)$', ans or '')
-    if not m: report.append((slug, 'skip: no verdict lead')); continue
-    lead, rest = m.groups()
+    if m: lead, rest = m.groups()
+    else:
+        # blunt openers from an earlier run ("No, not blind. ..." / "Not blind: ...") count as the verdict lead too
+        lead = next((b for b in BLUNT.values() if (ans or '').startswith(b)), None)
+        if not lead: report.append((slug, 'skip: no verdict lead')); continue
+        rest = ans[len(lead):].strip()
     pb = live(slug)
     if not pb: report.append((slug, 'skip: no live sample price')); continue
     slug_scent = (re.search(r'^scents: \[([^,\]]+)', src, re.M) or [None, slug])[1].strip()
@@ -66,7 +70,7 @@ for f in sorted(gdir.glob('is-*-worth-it.md')):
     fa = re.search(r'^faq:\n  - q: .*\n    a: "((?:[^"\\]|\\.)*)"$', src2, re.M)
     if fa:
         a = fa.group(1).replace('\\"', '"')
-        if re.search(r'20\d\d', a):
+        if re.search(r'20\d\d|checked [A-Z][a-z]{2} \d{1,2}\.$', a):  # Nov 14 dated sentence, or a live clause from an earlier run
             opener = re.match(r'^([^.]*\.)', a).group(1)
             src2 = src2.replace('    a: ' + q(a), '    a: ' + q(f'{opener} {pb}'), 1)
     head, sep, body = src2.partition('\n---\n')
