@@ -3,6 +3,7 @@
 For Jon's review. Nothing here is posted. Plan, tracking and production spec: [README.md](README.md).
 
 **Prices:** from the site's data (`data/scents.json`) on Dec 4, 2026. Sample prices were checked Nov 30. Bottle prices carry their own dates; the ones marked (Nov 14) or (Nov 15) are old, so re-check them after the Monday Dec 7 refresh and before posting. Every video's end card says "Prices checked [date]" with the oldest date it uses.
+**Dec 7 refresh:** every figure below still holds. Layton, Aventus, Oud Wood and Neroli Portofino bottle prices are confirmed Dec 7; the rest keep their dates. The Creed Men's 5-Piece Discovery Set sold out at Bluemercury on Dec 7, so no script calls it a safe buy (none does), and Ombré Leather is now the only in-stock pick on the strict list.
 **Wearer claims:** from our "what wearers say" research (`/mnt/project-files/content/community/`) and the Reddit tallies on the site. We never say we smelled or wore anything.
 **Hashtags (TikTok, 6):** #blindbuy #fragrancetok #perfumetok #nicheperfume #perfumerecommendations #fragrancegift
 **Affiliate line (every caption):** We earn from some shop links on the site.
@@ -29,7 +30,7 @@ For Jon's review. Nothing here is posted. Plan, tracking and production spec: [R
 
 **Caption:** Viral is not the same as safe. Four bottles wearers can't agree on, and three that are safe only if the style is already yours. Which one did you blind buy? Every price is on blindbuyguide.com (link in bio). We earn from some shop links on the site.
 **Pinned comment:** The full list, for him and for her, is the "Safe blind buys 2026" page on blindbuyguide.com.
-**Facts:** BR540 Bergdorf Goodman 70 ml $360 (Nov 14); Lost Cherry Bergdorf Goodman 50 ml $405 (Nov 14); Tobacco Vanille Scentsplit 50 ml $300 (Nov 30); Ombré Leather Tom Ford Beauty 50 ml $165 (Nov 14); Layton Scentsplit 75 ml $260 (Nov 30); Delina Scentsplit 30 ml $250 (Nov 30). Samples: MicroPerfumes 0.75 ml BR540 $7.97, Lost Cherry $9.97, By the Fireplace $3.97; Scentsplit 1 ml Tobacco Vanille $6.99 (all Nov 30). Reddit tally 20 of 31: site's By the Fireplace page.
+**Facts:** BR540 Bergdorf Goodman 70 ml $360 (Nov 14); Lost Cherry Bergdorf Goodman 50 ml $405 (Nov 14); Tobacco Vanille Scentsplit 50 ml $300 (Nov 30); Ombré Leather Tom Ford Beauty 50 ml $165 (Nov 14); Layton Scentsplit 75 ml $260 (Dec 7); Delina Scentsplit 30 ml $250 (Nov 30). Samples: MicroPerfumes 0.75 ml BR540 $7.97, Lost Cherry $9.97, By the Fireplace $3.97; Scentsplit 1 ml Tobacco Vanille $6.99 (all Nov 30). Reddit tally 20 of 31: site's By the Fireplace page.
 
 ---
 
@@ -51,7 +52,7 @@ For Jon's review. Nothing here is posted. Plan, tracking and production spec: [R
 
 **Caption:** The gift rule nobody tells you: if you don't know his style, the bottle isn't the gift, the guessing is. Safe picks only if you already know what he wears. Every price on blindbuyguide.com. We earn from some shop links on the site.
 **Pinned comment:** Our blind-buy-safe gifts list is on blindbuyguide.com (Gift guide, "Blind buy safe gifts").
-**Facts:** Paragon Luckyscent 90 ml $430 (Nov 15), sample MicroPerfumes $5.99 (Nov 30), Reddit 4 of 6 (site page). Oud for Greatness sample $5.97 (Nov 30), longevity 10+ hours (wearer research). Aventus Scentsplit 50 ml $365 (Nov 30). GIT Niche Beauty 100 ml $378 (Nov 14). Ombré Leather $165 (Nov 14). By the Fireplace sample $3.97 (Nov 30).
+**Facts:** Paragon Luckyscent 90 ml $430 (Nov 15), sample MicroPerfumes $5.99 (Nov 30), Reddit 4 of 6 (site page). Oud for Greatness sample $5.97 (Nov 30), longevity 10+ hours (wearer research). Aventus Scentsplit 50 ml $365 (Dec 7). GIT Niche Beauty 100 ml $378 (Nov 14). Ombré Leather $165 (Nov 14). By the Fireplace sample $3.97 (Nov 30).
 **Check before posting:** "A sample costs less than the gift wrap" is a joke, not a price claim; keep it only if Jon likes it.
 
 ---
@@ -96,7 +97,7 @@ For Jon's review. Nothing here is posted. Plan, tracking and production spec: [R
 
 **Caption:** Same house, very different odds. Which Tom Ford did you blind buy, and do you still wear it? We earn from some shop links on the site.
 **Pinned comment:** Our "How to find your Tom Ford" guide has every price on blindbuyguide.com.
-**Facts:** Lost Cherry $405 / 50 ml = $8.10/ml (Nov 14); Tobacco Vanille 8 to 12 hours (wearer research), sample $6.99; Black Orchid Sephora 50 ml $165 (Nov 14), truffle opening complaint (wearer research), sample $3.97; Ombré Leather $165 (Nov 14), strict-list status from the safe blind buys page; Oud Wood Scentsplit 30 ml $195 (Nov 30), 4 to 6 hours (wearer research); Neroli Portofino Tom Ford Beauty 50 ml $300 (Nov 14), 1 to 3 hours (safe blind buys page).
+**Facts:** Lost Cherry $405 / 50 ml = $8.10/ml (Nov 14); Tobacco Vanille 8 to 12 hours (wearer research), sample $6.99; Black Orchid Sephora 50 ml $165 (Nov 14), truffle opening complaint (wearer research), sample $3.97; Ombré Leather $165 (Nov 14), strict-list status from the safe blind buys page; Oud Wood Scentsplit 30 ml $195 (Dec 7), 4 to 6 hours (wearer research); Neroli Portofino Tom Ford Beauty 50 ml $300 (Dec 7), 1 to 3 hours (safe blind buys page).
 
 ---
 
