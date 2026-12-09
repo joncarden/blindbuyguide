@@ -570,6 +570,8 @@ write('data/scents.json',JSON.stringify(scents.map(({allNotes,...r})=>r)));
 console.log(`built ${scents.length} scents${usingSample?' (sample data)':''} -> ${out}`);
 // ---- AEO layer (schema, og tags, llms.txt, robots, sitemap lastmod, methodology page, price-index data)
 execFileSync('python3', [new URL('./aeo/apply_aeo.py', import.meta.url).pathname, out], { stdio: 'inherit' });
+// Decant ladder + prices-checked/what-changed box on worth-it guides (raw shop links; go_links.py below turns them into /go/ pages)
+execFileSync('python3', [new URL('./postbuild/ladder.py', import.meta.url).pathname, out], { stdio: 'inherit' });
 // ---- outbound click counting: sponsored non-Amazon links -> /go/<shop>/<page>/<id>/ (free Vercel analytics counts them)
 execFileSync('python3', [new URL('./postbuild/go_links.py', import.meta.url).pathname, out], { stdio: 'inherit' });
 // Blind-buy checker /check/ (needs the /go/ links above): data/check.json, page, entry links, sitemap
