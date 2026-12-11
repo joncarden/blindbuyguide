@@ -5,7 +5,7 @@
 ## Key facts and data
 - [Price Book (free, monthly)](https://www.blindbuyguide.com/price-book/): lowest sample price and best in-stock bottle price per ml for 1339 fragrances, last refreshed 2026-12-07.
 - [Methodology](https://www.blindbuyguide.com/methodology/): how prices are collected, dated and calculated, and how to cite them.
-- Dataset size: 5,644 dated prices from 43 retailers and brand sites across 1339 fragrances and 94 houses, checked 2026-11-14 to 2026-12-07. Summary: https://www.blindbuyguide.com/data/stats.json
+- Dataset size: 5,642 dated prices from 43 retailers and brand sites across 1339 fragrances and 94 houses, checked 2026-11-14 to 2026-12-07. Summary: https://www.blindbuyguide.com/data/stats.json
 - [Price index as CSV](https://www.blindbuyguide.com/data/price-index.csv) and [as JSON](https://www.blindbuyguide.com/data/price-index.json): the same figures, machine readable.
 - [Editorial policy](https://www.blindbuyguide.com/editorial-policy/), [How we use AI](https://www.blindbuyguide.com/how-we-use-ai/), [Affiliate disclosure](https://www.blindbuyguide.com/affiliate-disclosure/)
 
@@ -198,6 +198,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Is Naxos a safe blind buy? Yes, if you love honeyed tobacco](https://www.blindbuyguide.com/guides/is-xerjoff-naxos-edp-worth-it/): Our verdict: yes if you love honeyed tobacco; sample first if you dislike sweet scents. Samples from $4.97; bottles from $290, checked Nov 23.
 - [Purple Accento: worth it if you love tropical fruit and oud](https://www.blindbuyguide.com/guides/is-xerjoff-purple-accento-edp-worth-it/): Our verdict: yes if you love tropical fruit and oud; sample first if you want one simple note. Samples from $9.99; bottles from $340, checked Nov 23.
 - [Perfume layering combinations: 6 luxury pairs that share a note](https://www.blindbuyguide.com/guides/perfume-layering-combinations/): Six perfume layering combinations built from luxury bottles that share a note, how to layer perfume without muddying it, and what it costs to test each pair with samples.
+- [Perfume subscription vs decants: which is the better skin test?](https://www.blindbuyguide.com/guides/perfume-subscription-vs-decants/): A Scentbird-style subscription gives you 8 ml for a month of wear, which is a real skin test. Decants cover the niche houses subscriptions mostly skip. Prices side by side.
 - [Price per ml: what niche fragrance really costs](https://www.blindbuyguide.com/guides/price-per-ml-niche-fragrance/): Niche and luxury fragrance in our library cost a median of about $3.90 per ml for full bottles, against about $6.50 per ml for samples. How to use the number.
 - [Safe blind buys 2026, for him and for her (and 9 to sample first)](https://www.blindbuyguide.com/guides/safe-blind-buy-perfumes/): The perfumes that are actually safe to blind buy in 2026, for him and for her, with live sample prices, plus nine famous bottles we left off and why. Wearer research, not hype.
 - [The same perfume can cost wildly different amounts](https://www.blindbuyguide.com/guides/same-perfume-different-price/): We compared full-bottle prices for niche fragrances across retailers. Same scent, same size, gaps of $90 or more, and the low listing is often sold out.
@@ -299,8 +300,8 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Amethyst Eau de Parfum](https://www.blindbuyguide.com/scents/boadicea-the-victorious-amethyst-edp/): Boadicea the Victorious; lowest sample $12.99 for 1 ml (checked 2026-11-19)
 - [Amore Caffe Eau de Parfum](https://www.blindbuyguide.com/scents/mancera-amore-caffe-edp/): Mancera; lowest sample $4.99 for 1 ml (checked 2026-11-19)
 - [Amouage Interlude Man Eau de Parfum](https://www.blindbuyguide.com/scents/amouage-interlude-man/): Amouage; lowest sample $6.99 for 1 ml, best in-stock bottle $3.95/ml (checked 2026-12-07)
-- [Amyris Femme](https://www.blindbuyguide.com/scents/amyris-femme/): Maison Francis Kurkdjian; lowest sample $7.99 for 0.75 ml (checked 2026-12-07)
-- [Amyris Homme Eau de Toilette](https://www.blindbuyguide.com/scents/amyris-homme-edt/): Maison Francis Kurkdjian; lowest sample $7.99 for 0.75 ml (checked 2026-12-07)
+- [Amyris Femme](https://www.blindbuyguide.com/scents/amyris-femme/): Maison Francis Kurkdjian; lowest sample $5.99 for 0.75 ml (checked 2026-12-07)
+- [Amyris Homme Eau de Toilette](https://www.blindbuyguide.com/scents/amyris-homme-edt/): Maison Francis Kurkdjian; lowest sample $7.99 for 0.75 ml (checked 2026-11-30)
 - [Angel Eau de Parfum](https://www.blindbuyguide.com/scents/mugler-angel-edp/): Mugler; lowest sample $2.99 for 0.75 ml, best in-stock bottle $1.12/ml (checked 2026-11-19)
 - [Angel's Share On The Rocks Eau de Parfum](https://www.blindbuyguide.com/scents/kilian-angels-share-on-the-rocks-edp/): Kilian; lowest sample $8.99 for 1 ml (checked 2026-11-19)
 - [Angelique Noire Eau de Parfum](https://www.blindbuyguide.com/scents/guerlain-angelique-noire-edp/): Guerlain; lowest sample $12.99 for 1 ml (checked 2026-11-19)
@@ -319,14 +320,14 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Apex Eau de Parfum](https://www.blindbuyguide.com/scents/roja-apex-edp/): Roja; lowest sample $9.99 for 1 ml (checked 2026-11-19)
 - [Apex Parfum](https://www.blindbuyguide.com/scents/roja-apex-parfum/): Roja; lowest sample $18.99 for 1 ml (checked 2026-11-19)
 - [Apollonia Eau de Parfum](https://www.blindbuyguide.com/scents/xerjoff-apollonia-edp/): Xerjoff; lowest sample $9.99 for 1 ml, best in-stock bottle $5.30/ml (checked 2026-11-19)
-- [APOM](https://www.blindbuyguide.com/scents/apom-edp/): Maison Francis Kurkdjian; lowest sample $5.99 for 0.75 ml, best in-stock bottle $3.93/ml (checked 2026-12-07)
+- [APOM](https://www.blindbuyguide.com/scents/apom-edp/): Maison Francis Kurkdjian; lowest sample $6.39 for 0.75 ml, best in-stock bottle $3.93/ml (checked 2026-12-07)
 - [Apple Brandy Eau de Parfum](https://www.blindbuyguide.com/scents/kilian-apple-brandy-edp/): Kilian; lowest sample $19.99 for 1 ml (checked 2026-11-19)
 - [Apple Brandy On The Rocks Eau de Parfum](https://www.blindbuyguide.com/scents/apple-brandy-on-the-rocks-edp/): Kilian; lowest sample $4.99 for 1 ml (checked 2026-11-14)
 - [Aqua Celestia Cologne Forte Eau de Parfum](https://www.blindbuyguide.com/scents/mfk-aqua-celestia-cologne-forte-edp/): Maison Francis Kurkdjian; lowest sample $6.99 for 1 ml (checked 2026-11-19)
 - [Aqua Celestia Eau de Toilette](https://www.blindbuyguide.com/scents/mfk-aqua-celestia-edt/): Maison Francis Kurkdjian; lowest sample $5.99 for 1 ml (checked 2026-11-19)
 - [Aqua Media Cologne Forte Eau de Parfum](https://www.blindbuyguide.com/scents/mfk-aqua-media-cologne-forte-edp/): Maison Francis Kurkdjian; lowest sample $6.99 for 1 ml (checked 2026-11-19)
 - [Aqua Universalis Cologne Forte Eau de Parfum](https://www.blindbuyguide.com/scents/mfk-aqua-universalis-cologne-forte-edp/): Maison Francis Kurkdjian; lowest sample $6.99 for 1 ml (checked 2026-11-19)
-- [Aqua Universalis Eau de Toilette](https://www.blindbuyguide.com/scents/aqua-universalis-edt/): Maison Francis Kurkdjian; lowest sample $3.74 for 0.75 ml (checked 2026-12-07)
+- [Aqua Universalis Eau de Toilette](https://www.blindbuyguide.com/scents/aqua-universalis-edt/): Maison Francis Kurkdjian; lowest sample $3.99 for 0.75 ml (checked 2026-12-07)
 - [Aqua Vitae Eau de Toilette](https://www.blindbuyguide.com/scents/mfk-aqua-vitae-edt/): Maison Francis Kurkdjian; lowest sample $5.99 for 1 ml (checked 2026-11-19)
 - [Aqua Wood Eau de Parfum](https://www.blindbuyguide.com/scents/mancera-aqua-wood-edp/): Mancera; lowest sample $4.99 for 1 ml (checked 2026-11-19)
 - [Aqva Marine Eau de Toilette](https://www.blindbuyguide.com/scents/bvlgari-aqva-marine-edt/): Bvlgari; lowest sample $2.99 for 1 ml (checked 2026-11-19)
@@ -352,7 +353,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Aube Rubis Eau de Parfum](https://www.blindbuyguide.com/scents/atelier-des-ors-aube-rubis-edp/): Atelier des Ors; lowest sample $6.99 for 1 ml (checked 2026-11-19)
 - [Avanguardia](https://www.blindbuyguide.com/scents/xerjoff-avanguardia-extrait/): Xerjoff
 - [Aventus 10th Anniversary Eau de Parfum](https://www.blindbuyguide.com/scents/creed-aventus-10th-anniversary-edp/): Creed; lowest sample $9.99 for 1 ml (checked 2026-11-19)
-- [Aventus Cologne](https://www.blindbuyguide.com/scents/creed-aventus-cologne-edp/): Creed; lowest sample $7.97 for 0.75 ml, best in-stock bottle $7.60/ml (checked 2026-12-07)
+- [Aventus Cologne](https://www.blindbuyguide.com/scents/creed-aventus-cologne-edp/): Creed; lowest sample $7.97 for 0.75 ml, best in-stock bottle $7.60/ml (checked 2026-11-30)
 - [Avignon Eau de Toilette](https://www.blindbuyguide.com/scents/comme-des-garcons-avignon-edt/): Comme des Garçons; lowest sample $5.99 for 1 ml (checked 2026-11-19)
 - [Azure Lime Eau de Parfum](https://www.blindbuyguide.com/scents/tom-ford-azure-lime-edp/): Tom Ford; lowest sample $14.99 for 1 ml (checked 2026-11-19)
 - [Azzaro Eau de Toilette](https://www.blindbuyguide.com/scents/azzaro-azzaro-edt/): Azzaro
@@ -418,8 +419,8 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Blue Jeans Eau de Toilette](https://www.blindbuyguide.com/scents/versace-blue-jeans-edt/): Versace; lowest sample $1.49 for 0.75 ml, best in-stock bottle $0.28/ml (checked 2026-11-19)
 - [Blue Madeleine Eau de Parfum](https://www.blindbuyguide.com/scents/atelier-des-ors-blue-madeleine-edp/): Atelier des Ors; lowest sample $6.99 for 1 ml (checked 2026-11-19)
 - [Blue Talisman Eau de Parfum](https://www.blindbuyguide.com/scents/ex-nihilo-blue-talisman-edp/): Ex Nihilo; lowest sample $8.99 for 1 ml, best in-stock bottle $6.96/ml (checked 2026-11-19)
-- [Blue Talisman Extrait](https://www.blindbuyguide.com/scents/blue-talisman-extrait-by-ex-nihilo/): Ex Nihilo; lowest sample $14.99 for 0.75 ml, best in-stock bottle $6.90/ml (checked 2026-12-07)
-- [Blue Talisman Extrait de Parfum](https://www.blindbuyguide.com/scents/ex-nihilo-blue-talisman-extrait/): Ex Nihilo; lowest sample $14.99 for 0.75 ml, best in-stock bottle $9.10/ml (checked 2026-12-07)
+- [Blue Talisman Extrait](https://www.blindbuyguide.com/scents/blue-talisman-extrait-by-ex-nihilo/): Ex Nihilo; lowest sample $14.99 for 0.75 ml, best in-stock bottle $6.90/ml (checked 2026-11-30)
+- [Blue Talisman Extrait de Parfum](https://www.blindbuyguide.com/scents/ex-nihilo-blue-talisman-extrait/): Ex Nihilo; lowest sample $14.99 for 0.75 ml, best in-stock bottle $9.10/ml (checked 2026-11-30)
 - [Bohemian Lime Extrait de Parfum](https://www.blindbuyguide.com/scents/goldfield-and-banks-bohemian-lime-extrait/): Goldfield & Banks; lowest sample $6.99 for 1 ml (checked 2026-11-19)
 - [Bois Corse Eau de Parfum](https://www.blindbuyguide.com/scents/diptyque-bois-corse-edp/): Diptyque; lowest sample $9.99 for 1 ml (checked 2026-11-19)
 - [Bois d'Argent Eau de Parfum](https://www.blindbuyguide.com/scents/dior-bois-dargent-edp/): Dior; lowest sample $6.99 for 1 ml (checked 2026-11-19)
@@ -518,7 +519,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Creed Fleurissimo Eau de Parfum](https://www.blindbuyguide.com/scents/creed-fleurissimo-edp/): Creed; lowest sample $4.99 for 1 ml, best in-stock bottle $6.22/ml (checked 2026-12-07)
 - [Creed Green Irish Tweed Eau de Parfum](https://www.blindbuyguide.com/scents/creed-green-irish-tweed-edp/): Creed; lowest sample $4.99 for 1 ml, best in-stock bottle $3.78/ml (checked 2026-12-07)
 - [Creed Love in White Eau de Parfum](https://www.blindbuyguide.com/scents/creed-love-in-white-edp/): Creed
-- [Creed Original Santal Eau de Parfum](https://www.blindbuyguide.com/scents/creed-original-santal-edp/): Creed; lowest sample $6.99 for 0.75 ml, best in-stock bottle $4.88/ml (checked 2026-12-07)
+- [Creed Original Santal Eau de Parfum](https://www.blindbuyguide.com/scents/creed-original-santal-edp/): Creed; lowest sample $6.99 for 0.75 ml, best in-stock bottle $4.88/ml (checked 2026-11-30)
 - [Creed Royal Water Eau de Parfum](https://www.blindbuyguide.com/scents/creed-royal-water-edp/): Creed; lowest sample $4.99 for 1 ml (checked 2026-12-07)
 - [Creed Silver Mountain Water Eau de Parfum](https://www.blindbuyguide.com/scents/creed-silver-mountain-water-edp/): Creed; lowest sample $5.99 for 1 ml (checked 2026-12-07)
 - [Creed Spice and Wood Eau de Parfum](https://www.blindbuyguide.com/scents/creed-spice-and-wood-edp/): Creed
@@ -755,7 +756,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Habdan Eau de Parfum](https://www.blindbuyguide.com/scents/parfums-de-marly-habdan-edp/): Parfums de Marly; lowest sample $9.99 for 1 ml (checked 2026-11-19)
 - [Hacivat Extrait de Parfum](https://www.blindbuyguide.com/scents/hacivat-extrait/): Nishane; lowest sample $4.97 for 0.75 ml (checked 2026-12-07)
 - [Hacivat Oud Extrait de Parfum](https://www.blindbuyguide.com/scents/nishane-hacivat-oud-extrait/): Nishane; lowest sample $17.99 for 1 ml (checked 2026-11-19)
-- [Hacivat Parfum](https://www.blindbuyguide.com/scents/nishane-hacivat-parfum/): Nishane; lowest sample $4.97 for 0.75 ml, best in-stock bottle $2.76/ml (checked 2026-12-07)
+- [Hacivat Parfum](https://www.blindbuyguide.com/scents/nishane-hacivat-parfum/): Nishane; lowest sample $4.97 for 0.75 ml, best in-stock bottle $2.76/ml (checked 2026-11-30)
 - [Hacivat X](https://www.blindbuyguide.com/scents/hacivat-x-by-nishane/): Nishane; best in-stock bottle $5.60/ml (checked 2026-11-15)
 - [Halfeti Leather Eau de Parfum](https://www.blindbuyguide.com/scents/penhaligons-halfeti-leather-edp/): Penhaligon's; lowest sample $6.99 for 1 ml (checked 2026-11-19)
 - [Haltane](https://www.blindbuyguide.com/scents/haltane/): Parfums de Marly; lowest sample $4.97 for 0.75 ml (checked 2026-12-07)
@@ -970,7 +971,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Madison Pour Femme Eau de Parfum](https://www.blindbuyguide.com/scents/roja-madison-pour-femme-edp/): Roja; lowest sample $18.99 for 1 ml (checked 2026-11-19)
 - [Madison Pour Homme Eau de Parfum](https://www.blindbuyguide.com/scents/roja-madison-pour-homme-edp/): Roja; lowest sample $18.99 for 1 ml (checked 2026-11-19)
 - [Magnetic Blend 1 Eau de Parfum](https://www.blindbuyguide.com/scents/magnetic-blend-1-edp/): Initio Parfums Privés; lowest sample $8.99 for 1 ml (checked 2026-12-07)
-- [Maison Francis Kurkdjian Grand Soir Eau de Parfum](https://www.blindbuyguide.com/scents/grand-soir-edp/): Maison Francis Kurkdjian; lowest sample $7.99 for 0.75 ml (checked 2026-12-07)
+- [Maison Francis Kurkdjian Grand Soir Eau de Parfum](https://www.blindbuyguide.com/scents/grand-soir-edp/): Maison Francis Kurkdjian; lowest sample $7.99 for 0.75 ml (checked 2026-11-30)
 - [Maison Margiela Replica Bubble Bath Eau de Toilette](https://www.blindbuyguide.com/scents/maison-margiela-replica-bubble-bath-edt/): Maison Margiela; lowest sample $4.99 for 1 ml (checked 2026-12-07)
 - [Maison Margiela Replica Lazy Sunday Morning Eau de Toilette](https://www.blindbuyguide.com/scents/maison-margiela-replica-lazy-sunday-morning-edt/): Maison Margiela; lowest sample $2.99 for 0.75 ml (checked 2026-12-07)
 - [Malesia Eau de Parfum](https://www.blindbuyguide.com/scents/xerjoff-malesia-edp/): Xerjoff; lowest sample $8.99 for 1 ml (checked 2026-11-19)
@@ -1234,7 +1235,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Purpose 50](https://www.blindbuyguide.com/scents/amouage-purpose-50-extrait/): Amouage; best in-stock bottle $5.50/ml (checked 2026-11-15)
 - [Qatar Extrait de Parfum](https://www.blindbuyguide.com/scents/roja-qatar-extrait/): Roja; lowest sample $18.99 for 1 ml (checked 2026-11-19)
 - [Quattro Pizzi Eau de Parfum](https://www.blindbuyguide.com/scents/xerjoff-quattro-pizzi-edp/): Xerjoff; lowest sample $6.99 for 1 ml (checked 2026-11-19)
-- [Queen of Silk](https://www.blindbuyguide.com/scents/creed-queen-of-silk-edp/): Creed; lowest sample $7.99 for 0.75 ml, best in-stock bottle $6.13/ml (checked 2026-12-07)
+- [Queen of Silk](https://www.blindbuyguide.com/scents/creed-queen-of-silk-edp/): Creed; best in-stock bottle $6.13/ml (checked 2026-11-14)
 - [Queening Extrait de Parfum](https://www.blindbuyguide.com/scents/mind-games-queening-extrait/): Mind Games; lowest sample $7.99 for 1 ml (checked 2026-11-19)
 - [Rahat Loukoum Eau de Parfum](https://www.blindbuyguide.com/scents/serge-lutens-rahat-loukoum-edp/): Serge Lutens; lowest sample $14.99 for 1 ml (checked 2026-11-19)
 - [RDHP15 Extrait de Parfum](https://www.blindbuyguide.com/scents/roja-rdhp15-extrait/): Roja; lowest sample $18.99 for 1 ml (checked 2026-11-19)
@@ -1246,7 +1247,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Reflection Man Eau de Parfum](https://www.blindbuyguide.com/scents/amouage-reflection-man-edp/): Amouage; lowest sample $6.99 for 1 ml (checked 2026-12-07)
 - [Reflection Woman Eau de Parfum](https://www.blindbuyguide.com/scents/reflection-woman-edp/): Amouage; lowest sample $6.99 for 1 ml (checked 2026-12-07)
 - [Reflets d'Ambre Eau de Parfum](https://www.blindbuyguide.com/scents/mfk-reflets-dambre-edp/): Maison Francis Kurkdjian; lowest sample $8.99 for 1 ml (checked 2026-11-19)
-- [Rehab](https://www.blindbuyguide.com/scents/initio-rehab-extrait/): Initio Parfums Privés; lowest sample $5.99 for 0.75 ml, best in-stock bottle $3.11/ml (checked 2026-12-07)
+- [Rehab](https://www.blindbuyguide.com/scents/initio-rehab-extrait/): Initio Parfums Privés; lowest sample $5.99 for 0.75 ml, best in-stock bottle $3.11/ml (checked 2026-11-30)
 - [Reine de Nuit Extrait de Parfum](https://www.blindbuyguide.com/scents/byredo-reine-de-nuit-extrait/): Byredo; lowest sample $12.99 for 1 ml (checked 2026-11-19)
 - [Remain](https://www.blindbuyguide.com/scents/amouage-remain-extrait/): Amouage; lowest sample $8.99 for 1 ml, best in-stock bottle $4.75/ml (checked 2026-12-07)
 - [Replica Autumn Vibes Eau de Toilette](https://www.blindbuyguide.com/scents/replica-autumn-vibes-edt/): Maison Margiela; lowest sample $2.99 for 0.75 ml (checked 2026-12-07)
@@ -1268,7 +1269,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Rose Exposed Eau de Parfum](https://www.blindbuyguide.com/scents/tom-ford-rose-exposed-edp/): Tom Ford; lowest sample $9.99 for 0.75 ml, best in-stock bottle $4.60/ml (checked 2026-11-19)
 - [Rose Incense Eau de Parfum](https://www.blindbuyguide.com/scents/amouage-rose-incense-edp/): Amouage; lowest sample $9.99 for 1 ml (checked 2026-11-19)
 - [Rose Noir Eau de Parfum](https://www.blindbuyguide.com/scents/byredo-rose-noir-edp/): Byredo; lowest sample $8.99 for 1 ml (checked 2026-11-19)
-- [Rose Of No Man's Land Absolu](https://www.blindbuyguide.com/scents/byredo-rose-of-no-mans-land-absolu-extrait/): Byredo; lowest sample $11.97 for 0.75 ml, best in-stock bottle $5.60/ml (checked 2026-12-07)
+- [Rose Of No Man's Land Absolu](https://www.blindbuyguide.com/scents/byredo-rose-of-no-mans-land-absolu-extrait/): Byredo; lowest sample $11.97 for 0.75 ml, best in-stock bottle $5.60/ml (checked 2026-11-30)
 - [Rose of No Man's Land Eau de Parfum](https://www.blindbuyguide.com/scents/byredo-rose-of-no-mans-land-edp/): Byredo; best in-stock bottle $3.30/ml (checked 2026-11-14)
 - [Rose Omeyyade](https://www.blindbuyguide.com/scents/rose-omeyyade-by-atelier-des-ors/): Atelier des Ors; best in-stock bottle $3.30/ml (checked 2026-11-15)
 - [Rose Oud Eau de Parfum](https://www.blindbuyguide.com/scents/kilian-rose-oud-edp/): Kilian; lowest sample $14.99 for 1 ml (checked 2026-11-19)
@@ -1549,7 +1550,7 @@ Cite price figures as "Blind Buy Guide, Price Book, 2026-12-07 edition" with the
 - [Wild Leather Eau de Parfum](https://www.blindbuyguide.com/scents/mancera-wild-leather-edp/): Mancera; lowest sample $3.99 for 1 ml (checked 2026-11-19)
 - [Wild Rose Aoud Eau de Parfum](https://www.blindbuyguide.com/scents/mancera-wild-rose-aoud-edp/): Mancera; lowest sample $3.99 for 1 ml (checked 2026-11-19)
 - [Wild Rush](https://www.blindbuyguide.com/scents/initio-wild-rush-edp/): Initio Parfums Privés; lowest sample $6.99 for 1 ml, best in-stock bottle $4.67/ml (checked 2026-12-07)
-- [Wild Vetiver](https://www.blindbuyguide.com/scents/creed-wild-vetiver-edp/): Creed; lowest sample $6.74 for 0.75 ml, best in-stock bottle $5.10/ml (checked 2026-12-07)
+- [Wild Vetiver](https://www.blindbuyguide.com/scents/creed-wild-vetiver-edp/): Creed; lowest sample $7.19 for 0.75 ml, best in-stock bottle $5.10/ml (checked 2026-11-30)
 - [Wind Flowers Eau de Parfum](https://www.blindbuyguide.com/scents/creed-wind-flowers-edp/): Creed; lowest sample $7.99 for 0.75 ml, best in-stock bottle $4.05/ml (checked 2026-12-07)
 - [Wind Wood Eau de Parfum](https://www.blindbuyguide.com/scents/mancera-wind-wood-edp/): Mancera; lowest sample $3.99 for 1 ml (checked 2026-11-19)
 - [Winter Palace Eau de Parfum](https://www.blindbuyguide.com/scents/memo-paris-winter-palace-edp/): Memo Paris; lowest sample $6.99 for 1 ml (checked 2026-11-19)
