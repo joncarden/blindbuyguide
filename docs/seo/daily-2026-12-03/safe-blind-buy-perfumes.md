@@ -3,11 +3,11 @@ title: "Safe blind buy perfumes 2026: the honest list, for him and for her"
 seo_title: "Safe blind buys 2026, for him and for her (and 9 to sample first)"
 slug: safe-blind-buy-perfumes
 description: "The perfumes that are actually safe to blind buy in 2026, for him and for her, with live sample prices, plus nine famous bottles we left off and why. Wearer research, not hype."
-answer: "One purchase passes our strict blind-buy test right now: Tom Ford Ombré Leather ($165), if you already like leather. The two discovery sets that also pass, Creed's men's set and Tom Ford's Luxe set, were sold out at Bluemercury on Dec 7. Twelve more are safe only if you already love their style. Baccarat Rouge 540, Tobacco Vanille, Lost Cherry and By the Fireplace are not: sample first, from $3.97."
+answer: "One purchase passes our strict blind-buy test right now: Tom Ford Ombré Leather ($165), if you already like leather. The two discovery sets that also pass, Creed's men's set and Tom Ford's Luxe set, were sold out at Bluemercury on Dec 14. Twelve more are safe only if you already love their style. Baccarat Rouge 540, Tobacco Vanille, Lost Cherry and By the Fireplace are not: sample first, from $3.97."
 scents: [ombre-leather-edp, layton, creed-aventus, creed-green-irish-tweed-edp, xerjoff-naxos-edp, herod-edp, tom-ford-oud-wood, delina-edp, portrait-of-a-lady, mojave-ghost-edp, bal-d-afrique, tom-ford-neroli-portofino-edp, grand-soir-edp, baccarat-rouge-540-edp, tom-ford-tobacco-vanille-edp, tom-ford-lost-cherry-edp, black-orchid-edp, santal-33-edp, replica-by-the-fireplace-edt, replica-jazz-club-edt, oud-for-greatness, initio-paragon-extrait]
 faq:
   - q: "What perfume is safe to blind buy?"
-    a: "A discovery set is the safest blind buy: the Creed Men's 5-Piece Discovery Set ($380 for five 9.8 ml bottles at Bluemercury) earns a buy verdict, but it was sold out there on Dec 7, 2026. The one full bottle that passes our test is Tom Ford Ombré Leather ($165 for 50 ml), if you already like leather scents."
+    a: "A discovery set is the safest blind buy: the Creed Men's 5-Piece Discovery Set ($380 for five 9.8 ml bottles at Bluemercury) earns a buy verdict, but it was sold out there on Dec 14, 2026. The one full bottle that passes our test is Tom Ford Ombré Leather ($165 for 50 ml), if you already like leather scents."
   - q: "What is the safest blind buy for men?"
     a: "Tom Ford Ombré Leather, if you like leather. After that, Parfums de Marly Layton and Creed Aventus are the crowd-pleasers wearers argue about least, but both are $260 or more, so a sample (from $4.97) is still the smarter first step."
   - q: "What is the safest blind buy for women?"
@@ -17,8 +17,8 @@ faq:
   - q: "Is By the Fireplace a safe blind buy?"
     a: "No. In the Reddit threads we tallied, 20 of 31 commenters who took a side said sample it first, and every one of the 14 in the 2025 threads did. Samples are $3.97 at MicroPerfumes."
 published: 2026-11-18
-updated: 2026-12-07
-prices_as_of: 2026-12-07
+updated: 2026-12-14
+prices_as_of: 2026-12-14
 ---
 
 A blind buy is safe when the price is low enough to shrug off and the people who wear it mostly agree. Out of roughly 1,300 fragrances in our price library, one purchase passes that test today. Two boxes of minis pass too, but both are sold out right now. Twelve more pass only if you already know you love the style. That's not us being dramatic. That's the data.
@@ -39,7 +39,7 @@ Most of the library fails the first test: the median in-stock bottle in our [Nov
 
 The one full bottle that passes. Wearer opinion is unusually consistent: the occasional dislike is about leather itself, not the quality, and most report 8 to 12 hours of wear. Bottles from $165 (checked Nov 23, 2026), $15 over our line. **Safe blind buy only if you already like leather scents.** If you're not sure, samples are from $4.97 and the [worth-it guide](/guides/is-ombre-leather-edp-worth-it/) has every price.
 
-**Sold out, for now:** two discovery sets earned a buy verdict, and both were out of stock at Bluemercury when we checked on Dec 7, 2026. If either comes back, it goes straight back on this list.
+**Sold out, for now:** two discovery sets earned a buy verdict, and both were out of stock at Bluemercury when we checked on Dec 14, 2026. If either comes back, it goes straight back on this list.
 
 - **Creed Men's 5-Piece Discovery Set ($380):** five 9.8 ml minis of Aventus, Absolu Aventus, Silver Mountain Water, Millésime Impérial and Green Irish Tweed, or $7.76 per ml. One Aventus bottle starts at $365. [Full verdict](/guides/is-creed-mens-5-piece-discovery-set-worth-it/).
 - **Tom Ford Private Blend Luxe Discovery Set ($100):** four 3 ml minis, sold out since Nov 19. [Its verdict](/guides/is-tom-ford-private-blend-luxe-discovery-set-worth-it/).
