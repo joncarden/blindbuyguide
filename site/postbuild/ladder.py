@@ -8,7 +8,10 @@ link or its "Where to sample it" box), inserts right after the sample box:
    (try it), a 3-10 ml decant (wear it for a week), the full bottle (commit),
    with the price of each rung and what climbing the whole ladder costs as a
    share of the bottle. Rungs with no honest data are left out, never guessed.
-2. A "Prices checked <date> . verify at checkout" line plus "What changed since
+2. "Buy now or wait?": the bottle's own weekly price history (held, at its low,
+   or above its low) against how rarely tracked bottle prices move at all, plus
+   "size math" ($/ml by bottle size) when more than one size is listed.
+3. A "Prices checked <date> . verify at checkout" line plus "What changed since
    <previous check>", computed from data/price-history.csv (price moves, stock
    changes, new or dropped listings). Bottle prices older than the sample
    check are dated separately so the page never implies they are fresh.
@@ -142,7 +145,84 @@ def changes(h, slug):
     return prev_d, out
 
 
-def block(slug, s, r, h):
+def bottle_moves(h):
+    """(bottle listings checked at least twice, how many changed price, median first-check date)."""
+    seen = defaultdict(set)
+    for slug, by_d in h.items():
+        for d, rows in by_d.items():
+            for k, r in rows.items():
+                if k[0] == 'bottle':
+                    seen[(slug,) + k].add(round(float(r['price']), 2))
+    n = defaultdict(int)
+    for slug, by_d in h.items():
+        for d, rows in by_d.items():
+            for k in rows:
+                if k[0] == 'bottle':
+                    n[(slug,) + k] += 1
+    tracked = [k for k in seen if n[k] >= 2]
+    first = defaultdict(lambda: '9999')
+    for slug, by_d in h.items():
+        for d, rows in by_d.items():
+            for k in rows:
+                if k[0] == 'bottle' and (slug,) + k in tracked:
+                    first[(slug,) + k] = min(first[(slug,) + k], d)
+    since = sorted(first.values())[len(first) // 2] if first else ''
+    return len(tracked), sum(1 for k in tracked if len(seen[k]) > 1), since
+
+
+BF = ('2026-11-27', '2026-11-30')  # a check on/before Thanksgiving and one after Cyber Monday spans Black Friday
+
+
+def wait_line(slug, s, third, h, stats):
+    if not third:
+        return ''
+    key = ('bottle', third['retailer'], float(third['size_ml']))
+    pts = sorted((d, float(rows[key]['price'])) for d, rows in h.get(slug, {}).items() if key in rows)
+    tracked, moved, since = stats
+    if len(pts) < 2:
+        if tracked < 20:
+            return ''
+        verdict = "Don't try to time it."
+    else:
+        verdict = ''
+    first_d, last_d = (pts[0][0], pts[-1][0]) if pts else ('', '')
+    now = pts[-1][1] if pts else 0
+    lo = min((p for _, p in pts), default=0)
+    hi = max((p for _, p in pts), default=0)
+    n = len(pts)
+    bf = ', Black Friday included' if first_d < BF[0] and last_d >= BF[1] else ''
+    what = f"{shop(third['retailer'])} {ml(third['size_ml'])}"
+    if verdict:
+        pass
+    elif abs(hi - lo) < 0.01:
+        verdict = f"Nothing to wait for. The {esc(what)} bottle has sat at {money(now)} at all {n} of our checks since {esc(day(first_d))}{bf}."
+    elif abs(now - lo) < 0.01:
+        was = max(pts, key=lambda x: x[1])
+        verdict = f"Now is fine. {money(now)} is the lowest we've recorded for the {esc(what)} bottle, down from {money(was[1])} on {esc(day(was[0]))}."
+    else:
+        low_d = [d for d, p in pts if abs(p - lo) < 0.01][-1]
+        verdict = f"No rush. The {esc(what)} bottle was {money(lo)} on {esc(day(low_d))} and is {money(now - lo)} higher now. Sample while you wait."
+    ctx = ''
+    if tracked >= 20:
+        ctx = (f" Of the {tracked} bottle listings we re-check every week, {'only ' if moved else ''}{moved} {'has' if moved == 1 else 'have'} changed price since {esc(day(since))}{'' if bf else ', Black Friday included'}."
+               " Luxury bottles rarely go on sale, so the money you can actually save is in sampling first.")
+    sizes = {}
+    for o in s.get('full_bottle_offers') or []:
+        if usd(o) and float(o['size_ml']) >= 30 and o.get('in_stock') is not False:
+            per = float(o['price']) / float(o['size_ml'])
+            z = float(o['size_ml'])
+            if z not in sizes or per < sizes[z]:
+                sizes[z] = per
+    size = ''
+    if len(sizes) >= 2:
+        big, small = max(sizes), min(sizes)
+        if big >= 1.5 * small and sizes[big] < sizes[small] - 0.005:
+            size = (f'<br><strong>Size math:</strong> {esc(ml(big))} works out to {money(sizes[big])}/ml vs {money(sizes[small])}/ml for {esc(ml(small))}.'
+                    ' The bigger bottle only wins if the decant earned it.')
+    return (f'<p class="muted" style="font:13px var(--sans);margin-top:6px"><strong>Buy now or wait?</strong> {verdict}{ctx}{size}</p>')
+
+
+def block(slug, s, r, h, stats=(0, 0, '')):
     latest, first, second, third = r
     rows = []
 
@@ -165,6 +245,7 @@ def block(slug, s, r, h):
         climb = f'<p class="muted" style="font:13px var(--sans);margin-top:6px">Testing first costs {money(spent)}, about {pct:.0f}% of the bottle. Stop at whichever rung says no.</p>'
     else:
         climb = '<p class="muted" style="font:13px var(--sans);margin-top:6px">Stop at whichever rung says no.</p>'
+    climb += wait_line(slug, s, third, h, stats)
     # Dates and what changed
     prev_d, ch = changes(h, slug)
     bottle_note = ''
@@ -200,6 +281,7 @@ def slug_of(page, scents):
 
 def main():
     scents, hist = load()
+    stats = bottle_moves(hist)
     done = skipped = 0
     for d in sorted((ROOT / 'guides').glob('is-*-worth-it')):
         f = d / 'index.html'
@@ -214,7 +296,7 @@ def main():
             if clean != page:
                 f.write_text(clean)
             continue
-        b = block(slug, scents[slug], r, hist)
+        b = block(slug, scents[slug], r, hist, stats)
         # After the "Where to sample it" box, else before the first <h2>.
         m = re.search(r'<div class="samplebox">.*?</div></div>', clean, re.S)
         if m:
